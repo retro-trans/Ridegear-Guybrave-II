@@ -1,0 +1,197 @@
+[
+ {
+  "disc": 1,
+  "name": "/AXELA.STR",
+  "lba": 23,
+  "sectors": 1112,
+  "frames": 111,
+  "resolution": [
+   320,
+   240
+  ],
+  "sha256": "f1234547e9884c9f78e39896d611e4a3c8589ad03b56ab407ab2f7c83f1e9da0",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 1,
+  "name": "/GB2ELIM.STR",
+  "lba": 121740,
+  "sectors": 3723,
+  "frames": 372,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "bec54ea1396a5521a0827bde51c79efabc47d8d593a6dc9d7523edbd866bf6ed",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 1,
+  "name": "/GB2MARS1.STR",
+  "lba": 125463,
+  "sectors": 3053,
+  "frames": 305,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "f5a3219e10bcf7d27e73bc8d1da036cc7d32e653a371de1449a0b074080ad0f4",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 1,
+  "name": "/GB2OP.STR",
+  "lba": 1135,
+  "sectors": 15817,
+  "frames": 1580,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "cc04b63e21388e4edbbb1fe14aac1bacc872397aec4d75d8b4eb6ce998608f9a",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 1,
+  "name": "/GB2SS.STR",
+  "lba": 128516,
+  "sectors": 3053,
+  "frames": 305,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "21bcb4bfcfb029a605bedffd5e14a4d3c049447048a9c4d48508486e0d325883",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 1,
+  "name": "/GB2TRNS.STR",
+  "lba": 16952,
+  "sectors": 2862,
+  "frames": 286,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "da10acc1208512d2fd5fbb9db8682a364826d2f99ed7be45837593fa272ed5d5",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 1,
+  "name": "/GB2TRNS2.STR",
+  "lba": 19814,
+  "sectors": 820,
+  "frames": 82,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "1497605275b406026c9cffcc7f23e0274b679997484af3a3c936f061c983288c",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 2,
+  "name": "/AXELA.STR",
+  "lba": 23,
+  "sectors": 1112,
+  "frames": 111,
+  "resolution": [
+   320,
+   240
+  ],
+  "sha256": "f1234547e9884c9f78e39896d611e4a3c8589ad03b56ab407ab2f7c83f1e9da0",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 2,
+  "name": "/GB2EMPR.STR",
+  "lba": 121740,
+  "sectors": 3203,
+  "frames": 320,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "dc23cec4167449e417a39e366f8af955f80dc5f3afb09897e8e53c3d11ef7688",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 2,
+  "name": "/GB2EMPR2.STR",
+  "lba": 124943,
+  "sectors": 2302,
+  "frames": 230,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "5f1b22a64465069b744d8ae7e32bae25d8a90f8d37cf1f7f9612c7c94178a9c1",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 2,
+  "name": "/GB2END.STR",
+  "lba": 127245,
+  "sectors": 40445,
+  "frames": 4040,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "d8696697293656afdf3e404d8b8f720d817cd71bf89eed7b315044919cfc1b53",
+  "status": "English song credits inserted, diagnostic playback tested"
+ },
+ {
+  "disc": 2,
+  "name": "/GB2MARS2.STR",
+  "lba": 167690,
+  "sectors": 1551,
+  "frames": 155,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "8572e9500aa3977568e1ed17468796c2035b75ba72c18d0b3d476c59fb7279e8",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 2,
+  "name": "/GB2OP.STR",
+  "lba": 1135,
+  "sectors": 15817,
+  "frames": 1580,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "cc04b63e21388e4edbbb1fe14aac1bacc872397aec4d75d8b4eb6ce998608f9a",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 2,
+  "name": "/GB2TRNS.STR",
+  "lba": 16952,
+  "sectors": 2862,
+  "frames": 286,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "da10acc1208512d2fd5fbb9db8682a364826d2f99ed7be45837593fa272ed5d5",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ },
+ {
+  "disc": 2,
+  "name": "/GB2TRNS2.STR",
+  "lba": 19814,
+  "sectors": 820,
+  "frames": 82,
+  "resolution": [
+   320,
+   224
+  ],
+  "sha256": "1497605275b406026c9cffcc7f23e0274b679997484af3a3c936f061c983288c",
+  "status": "Frame samples and ASR reviewed, audio unconfirmed"
+ }
+]

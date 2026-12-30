@@ -1,0 +1,79 @@
+{
+  "reference": "Pilot profiles, SLPS_016.43 at RAM 0x80086D00 through 0x80087094, plus SHIP00 and STATUS textures and EYE_CAT loading cards, EXEDAT/SEL.BIN and MENU.BIN. Pilot profile JONNY takes priority over JOHNNY in the loading art. GROG on the loading card takes priority over GLOG in the debug menu.",
+  "address": "Use names without honorifics. Raiden uses Sir and formal phrasing. Ken calls the doctor Gramps. Momo uses Ken as a familiar form of address.",
+  "pilots": {
+    "ケン": [
+      "Ken",
+      "Brave",
+      "hotheaded pilot"
+    ],
+    "スカリー": [
+      "Sculy",
+      "Harpy",
+      "outspoken pilot"
+    ],
+    "ライデン": [
+      "Raiden",
+      "Cyclope",
+      "formal warrior, loves food"
+    ],
+    "ジョニー": [
+      "Jonny",
+      "Edge",
+      "cool and self-assured pilot"
+    ],
+    "モモリータ": [
+      "Momolita",
+      "Harpy",
+      "Momo, android messenger"
+    ],
+    "ナユリータ": [
+      "Nayulita",
+      "Tabur Comet",
+      "Helio Runner"
+    ],
+    "ケモー博士": [
+      "Dr. Kemoo",
+      "Moonlit General",
+      "researcher"
+    ]
+  },
+  "terms": {
+    "ライドギア": "Ridegear",
+    "ギア": "Gear",
+    "オービタルギア": "Orbital Gear",
+    "マーシャンズ": "Martians",
+    "ＭＭ大戦": "MM War",
+    "コロッサス島": "Colossus Island",
+    "バニシングモーター": "Vanishing Motor",
+    "バニシングドライブ": "Vanishing Drive",
+    "メック": "Mecks",
+    "ウォーラス２": "Walrus 2",
+    "倉庫": "Storage",
+    "称号": "Title",
+    "トレジャー": "Treasure",
+    "強化パーツ": "Upgrade Part",
+    "エリキシル": "Elixer",
+    "ラグナロック号": "Ragnarok",
+    "シャローナ": "Sharona",
+    "エリミネーターズ": "Eliminators",
+    "ヘリアデス": "Heliades",
+    "マーズ皇帝": "Emperor Mars",
+    "ヴァルター": "Walter",
+    "ザウエル": "Sauer",
+    "カウンタープラネット": "Counter Planet",
+    "システムガーダー": "System Guard",
+    "フォボス": "Phobos",
+    "エリキシルの災厄": "Elixer Scourge"
+  },
+  "provisional": {
+    "ダハー大佐": "Colonel Daha",
+    "シレナイト": "Selenite",
+    "グロッグ": "Grog",
+    "ミップス": "Mips",
+    "シーク": "Seek",
+    "ゼクター": "Zecta",
+    "エリーナ": "Elina",
+    "ヘリオランナー": "Helio Runner"
+  }
+}

@@ -1,0 +1,6486 @@
+{
+ "main": [
+  [
+   17116,
+   16,
+   "214221a9259bbe56399c51d936d392a38cbe3949a904c1f8e7d27c2d9e6ee299",
+   "Walter Unit 2"
+  ],
+  [
+   17184,
+   16,
+   "c6b444faf1d23b3578ea0ebc6964a8dece5bcb2833d7d2a909e99684faa52767",
+   "Walter Unit 1"
+  ],
+  [
+   17252,
+   8,
+   "10f0fbc253870a85f5a4ced787fca4ed9a2a306d408a5c058709118535fd8300",
+   "Unit 24"
+  ],
+  [
+   17312,
+   8,
+   "fe290477215b5b39330185873614339d2e1fdd8ddb8b486ad48d717041fd35e9",
+   "Unit 23"
+  ],
+  [
+   17348,
+   8,
+   "9fc9561e6e3938c9e31b888329ff42b772479fc0689762a5c5a9d9ca422efd4a",
+   "Unit 22"
+  ],
+  [
+   17384,
+   8,
+   "23e9c47b1d941c3966df38f7eab5a34c87608b3ab2fd73db2af0b574b9a15d77",
+   "Unit 21"
+  ],
+  [
+   17420,
+   8,
+   "441cde11d5345896572647d5c4ac9e11aeee07bd66f488303b4667d3a23d849b",
+   "Unit 20"
+  ],
+  [
+   17480,
+   8,
+   "3bcbadf083d39b9425a1e9f8f5ce1a9dc375d425f72ac16427b05b07695bbd0e",
+   "Unit 19"
+  ],
+  [
+   17516,
+   8,
+   "f94b0141486d2497a4734be4d34ad49421cac74e8dd290e845d7d4b8ec9349c2",
+   "Unit 18"
+  ],
+  [
+   17552,
+   8,
+   "4fbf2499689311e589e3e9d7c5c5c242c7f567d39ed7fad4a9aaf5e04bed220f",
+   "Unit 17"
+  ],
+  [
+   17588,
+   8,
+   "32377bbb62d4d2667bdc30f3b67307b690319618438443195550090c4923cb17",
+   "Unit 16"
+  ],
+  [
+   17624,
+   8,
+   "965a81ceabb5e67e72206aa0176cbf40c47a73536b73930b9634d9330a9d3d2a",
+   "Unit 15"
+  ],
+  [
+   17660,
+   8,
+   "d41c6b6c5e74f2d4dc5a5d6e68f202cd9ca22e6c7a35654cd8ad00e5b36c9e5a",
+   "Unit 14"
+  ],
+  [
+   17696,
+   8,
+   "47f8b7a401678e5ec1f3e1725448c1a726208f666e455384ceadfe8f53888d39",
+   "Unit 13"
+  ],
+  [
+   17732,
+   8,
+   "05fabb2c8138742988ae61f76b851c59fa8690760296f6816f012d21b5bbdce7",
+   "Unit 12"
+  ],
+  [
+   17768,
+   8,
+   "5c94d2ff2e995e6b7bafa3ac56e5fcf87df1676f4c43196afb4a99f1743f7c31",
+   "Unit 11"
+  ],
+  [
+   17828,
+   8,
+   "a2f26a23b1e6bbd62855e20df7f55256bcc4f5e394db307c984708a9586dd75e",
+   "Unit 10"
+  ],
+  [
+   17864,
+   8,
+   "b45b5ba02419128be0a42a03381046f7f83299d2a7a2ecd910b253580ade6bc0",
+   "Unit 09"
+  ],
+  [
+   17900,
+   8,
+   "9fb91fcfe5dcfadfdca05e24347b73b7400f0768afc2c317c22d960ca8338aaa",
+   "Unit 08"
+  ],
+  [
+   17936,
+   8,
+   "88f07ac476c2925a4b762efebf7947c330577241abbe5d517851c4c5c744d1da",
+   "Unit 07"
+  ],
+  [
+   17972,
+   8,
+   "32982328e6c786d55ea768b167c152f1b7464743bf8decef09b61a8ef4172cb4",
+   "Unit 06"
+  ],
+  [
+   18008,
+   20,
+   "6af086f5a4ba69dc5b731c00bd268cc41c756612b99558899c7905c1b8d61a54",
+   "Unit 05 Truck"
+  ],
+  [
+   18080,
+   8,
+   "32d535f3bacdd1e697b0874735a83a899b658907de908f2ee1ec727a1e554ca3",
+   "Unit 04"
+  ],
+  [
+   18140,
+   8,
+   "6edcb0f6c68ef7c3286a2c02fd98b93b12645dd051125346e35e58844e436fea",
+   "Unit 03"
+  ],
+  [
+   18176,
+   8,
+   "5054549e8ca1db6ce6aa0bcfeb9ca8da99b255d84782dce866acf8ec982855ca",
+   "Unit 02"
+  ],
+  [
+   18212,
+   8,
+   "9204da1c4cce5b7bae2e2a1778eb198af1b5d51083fea924dedf7ce70a23d0b1",
+   "Unit 01"
+  ],
+  [
+   18272,
+   12,
+   "efc56799253bd75210a4be0b5bb211cf2314c710337cf354f4ee33eca18d9025",
+   "Target 2"
+  ],
+  [
+   18336,
+   12,
+   "c24aadef282dc30ebd70ccd27ffc88e37d21e889c8e9402fb5da7ca0b94febf7",
+   "Target 1"
+  ],
+  [
+   18424,
+   10,
+   "0cdb69cafe189689ca062210fb33290fe70a939a44638a99e99ffa86c1264208",
+   "Slug C"
+  ],
+  [
+   18460,
+   10,
+   "8ae98947507f7c6c32185a6446c1f42ad1ffb19d691ae41770604a2c379ae7d3",
+   "Slug B"
+  ],
+  [
+   18496,
+   10,
+   "2425fc2c0f0d3b62883de8311d61ca9fa85670e7f043babc95a32cc8f7641815",
+   "Slug A"
+  ],
+  [
+   18556,
+   16,
+   "eac076dbf8e3d191f699084a8d1f1925bb5f5f83c25b4770aad1d94341304c4c",
+   "Mars Assault C"
+  ],
+  [
+   18600,
+   16,
+   "f52619295215b0ffe035cf01d8291cba584c38dcaaff053de84d57bc8fd631c0",
+   "Mars Assault B"
+  ],
+  [
+   18644,
+   16,
+   "7a90de0c17c85c4bc92c2035f06de4ab4b0c77521d165f72ce8380afadbc3174",
+   "Mars Assault A"
+  ],
+  [
+   18712,
+   10,
+   "8edab502f9e0dc404eb50808e3fce1635f3962c72d8d4463620001d557a32e55",
+   "Troll C"
+  ],
+  [
+   18748,
+   10,
+   "b9d65103d8c79b3f6bb038dbc472cce41c6626f42010c8d0b4c7f2fb3206fe1e",
+   "Troll B"
+  ],
+  [
+   18784,
+   10,
+   "d5c1ffa2730c2b59df46aa96b08691ec58b26128e1a8a5f3acbda561942b573e",
+   "Troll A"
+  ],
+  [
+   18844,
+   18,
+   "64502f7425b86e0cfcd899fb7449645423efecd2e619a06d76656ca65ce9eda7",
+   "Mars Crawler C"
+  ],
+  [
+   18888,
+   18,
+   "314767f8d53ed05ca0109e531a3e8fdce33e89e935cdfcda663bf8d629c4b36e",
+   "Mars Crawler B"
+  ],
+  [
+   18932,
+   18,
+   "59096ad8712947222c015aaf6884aece46480e6dfcb22344e8dba8213c93e2d0",
+   "Mars Crawler A"
+  ],
+  [
+   19000,
+   10,
+   "49ca6a04dd31369637b9709a5db7a4e33f365833d1f2a9e666a4362342567114",
+   "Hound B"
+  ],
+  [
+   19036,
+   10,
+   "76fc077c8c6c5050770d8b784f49b819886f189edfff59e6d7efda3c711126b5",
+   "Hound A"
+  ],
+  [
+   19096,
+   10,
+   "c1f57288218c6f1d09202c6082865d9ff2e770431dbddf4b16d43b05ac5a326e",
+   "Frog B"
+  ],
+  [
+   19132,
+   10,
+   "54cbb9d542816da9bc08c48659111f716cc0270f723acca554643839c976fc94",
+   "Frog A"
+  ],
+  [
+   19192,
+   16,
+   "decd700e4652078d5c54b4f6b3e3006d89de462230b1063debaa80b22b3f0522",
+   "Mars Worker B"
+  ],
+  [
+   19236,
+   16,
+   "d6bff82853a49e5578a3ac6320aba5508612f6fe7c5dabdd3bfd888057001382",
+   "Mars Worker A"
+  ],
+  [
+   19304,
+   8,
+   "b2339eb3c1f65095b37248cf567437106566ff6a40b846457102bbd5b2959900",
+   "Wight B"
+  ],
+  [
+   19340,
+   8,
+   "ba0ba3abf372fdd17fe806089eab729670d749da5e1bdde401a41c6a66eb5a1c",
+   "Wight A"
+  ],
+  [
+   19448,
+   10,
+   "ab862abe59c08311fb3cdf3c48ff74b6e4b1b6ede3d0deb7ad0dcb800b9832ec",
+   "Beetle C"
+  ],
+  [
+   19484,
+   10,
+   "ce2eb162ecaf27602cdf2154ba8cd0211130c39a25b895f468d3e7aaf80e319d",
+   "Beetle B"
+  ],
+  [
+   19520,
+   10,
+   "394f9e9c01fab6ed8774b8f0cb6c46fc1b85408fd691961e19fb51f46ddf3d6b",
+   "Beetle A"
+  ],
+  [
+   19580,
+   10,
+   "a1ab20b00ff682721abf912b4f9cb4eb460de57e17c4b9176df095c206ade6e4",
+   "Legger C"
+  ],
+  [
+   19616,
+   10,
+   "fe2e39853271b0df351fdc81a967051d663a3ab0e1bc2e9eaaa5cd5441c32ba8",
+   "Legger B"
+  ],
+  [
+   19652,
+   10,
+   "668e0eca173cbe9de72b25221ae0fb6a405870cd8870a5ddfd32a3119ec9d858",
+   "Legger A"
+  ],
+  [
+   19712,
+   10,
+   "df264200a9530680a5f99d61bac60e6f7f2e2f3d22866cb7498d005003d57ab4",
+   "Raptor C"
+  ],
+  [
+   19748,
+   10,
+   "11a0a0a2570f921a80b5578f457da1fefe50590ecbb235e58df6e6a8ae042548",
+   "Raptor B"
+  ],
+  [
+   19784,
+   10,
+   "d015c889a3677d36fbb08238b5e9a1dfc5ea3157eb98e9e167418342c8c5014a",
+   "Raptor A"
+  ],
+  [
+   19844,
+   10,
+   "9da740d70fa506393c23bcbca8463b17451092c030d6d7fc30907032109dc202",
+   "Wisp C"
+  ],
+  [
+   19880,
+   10,
+   "1fb1d4aef0b3bd7f9ab55d1b6439a1c4abbf6443252b946ea060f260aca51a9e",
+   "Wisp B"
+  ],
+  [
+   19916,
+   10,
+   "3e8c5fb137a0be20be72e791ae097e76efed5f6459b030535ba63e7bc40663c6",
+   "Wisp A"
+  ],
+  [
+   19976,
+   8,
+   "4a344c36033a581e0764e64967d23da232e7c432b601e8c788b0d4f05662687b",
+   "Barrel C"
+  ],
+  [
+   20012,
+   8,
+   "1ae4d778da597e4e08a107031317c12665bf0ddb0eb0ecef96908219b0df2d32",
+   "Barrel B"
+  ],
+  [
+   20048,
+   8,
+   "f565e3f5a563fb9946e59ec70be717c53f987bc9fb945245fec03a2fafa74045",
+   "Barrel A"
+  ],
+  [
+   20108,
+   8,
+   "357a1938de1fa5cd1dda3dbbce7df59a01c7ffd0884df9dde07197769b187054",
+   "Helm C"
+  ],
+  [
+   20144,
+   8,
+   "6c07282ed0332ff8fc05968b90b3650e069594b08a4b5bf8e4d46cf624225872",
+   "Helm B"
+  ],
+  [
+   20180,
+   8,
+   "a5387f11a2cd7509f4c85850d85e8cfd494612bc55ddee71169d8c74adb444cd",
+   "Helm A"
+  ],
+  [
+   20240,
+   12,
+   "ba09de0b05584514ace73c7d257e6fb12e7360078855e9607bb99f35cc6a257a",
+   "Tweezer C"
+  ],
+  [
+   20280,
+   12,
+   "d6b3725456a812b6bf4fe1ef9272ce035a77c524acf5b6f3fb64115120ebada1",
+   "Tweezer B"
+  ],
+  [
+   20320,
+   12,
+   "af9e1823fca581f22aef7c17d43f93e1f00c0e181a4e3710c611368057eb6bde",
+   "Tweezer A"
+  ],
+  [
+   20384,
+   10,
+   "439deb65dc032a2d5801683a5dca8544039be0e90e08c0b5ec85230d1c85a52b",
+   "Ox C"
+  ],
+  [
+   20420,
+   10,
+   "3ceebfd4d381c01a191f23da121c4570ed3dd0f8a614000b3a399cca48d731b8",
+   "Ox B"
+  ],
+  [
+   20456,
+   10,
+   "19c08148f9da1063f61889ec4bedcb16ce0ed128c1541e4df8e838ee001d9026",
+   "Ox A"
+  ],
+  [
+   20516,
+   20,
+   "f41bd20e3abd57dbdfb0771f1a4f4a74a551534335e430a11986aed931852ca6",
+   "Mars General+ C"
+  ],
+  [
+   20564,
+   20,
+   "9acb1f1acfe6e16bdd3b58985baef90ecfb31e31f761ff38e10c0d0768cd13da",
+   "Mars General+ B"
+  ],
+  [
+   20612,
+   20,
+   "50f981df725c1b3b541e84c91e23d48c96a19fc115c5c3ece2522de17f53fdc5",
+   "Mars General+ A"
+  ],
+  [
+   20684,
+   18,
+   "1c912fe8789c56b3d334b947003d5a7f148740cba4c54d2d1e30b82621e054d5",
+   "Mars Assassin+ C"
+  ],
+  [
+   20728,
+   18,
+   "75b312a002b72adcded2b4094ded19cda0fcda8e66a240f87ea3b8a29311e3aa",
+   "Mars Assassin+ B"
+  ],
+  [
+   20772,
+   18,
+   "4ee7e4bf3e25ec8836cfcfa8b6008316120af7082609c44fc1a3beacf3832d19",
+   "Mars Assassin+ A"
+  ],
+  [
+   20840,
+   16,
+   "deafd0b24d3ee6bb489b12f54a5f506898bffbe88e68d5a52aa72c4f6c7d8e17",
+   "Mars Maxim B"
+  ],
+  [
+   20884,
+   16,
+   "d73f4b0dbdf9671782a4dd55e6ff3595a15c8e511a3046e63e390f9a61ff23c7",
+   "Mars Maxim A"
+  ],
+  [
+   20952,
+   18,
+   "80e2b4d581f7cabb16988abb43bc66e6de7757d025d0681ae5c0d87a38d4eff3",
+   "Mars Commander C"
+  ],
+  [
+   20996,
+   18,
+   "57b358fc8c1a56eff376f9d23c021ae0fbc14c0f73f79cf1fe9acf8dfb6d2f79",
+   "Mars Commander B"
+  ],
+  [
+   21040,
+   18,
+   "c90e3508ac2405d6b182f98f657aa491922689aa771179b538f6bd2a9f41063d",
+   "Mars Commander A"
+  ],
+  [
+   21108,
+   16,
+   "a6df57c841e7559637823898bad9ffbc379ab9b83750bad727cf08a5473e39ad",
+   "Mars General"
+  ],
+  [
+   21176,
+   18,
+   "1bf0d1c78b26d67bf9be8ef62a45a55bfb673414c91090b2797cfe744c0ef332",
+   "Mars Speeder C"
+  ],
+  [
+   21220,
+   18,
+   "d80c87e1eebeb1173b4b2934e70fd8f0d387ed34e8a2b3e48770dce9207af62c",
+   "Mars Speeder B"
+  ],
+  [
+   21264,
+   18,
+   "e92658deb3f2967d43cdf6770d30e7c8801d0217c199d2ef423adcd9d5776c82",
+   "Mars Speeder A"
+  ],
+  [
+   21332,
+   14,
+   "e9c71f16875e3d28b6dc12ce1d90a359a109d5bd9a5c2e63e467b382e9b9e2eb",
+   "Mars Diver"
+  ],
+  [
+   21396,
+   16,
+   "a0e81277f84374108ffbebea3c0df778b5ff4daa772b385c89f19509cab5a036",
+   "Mars Assassin 3"
+  ],
+  [
+   21464,
+   16,
+   "402cc606eff206af76d909a5b33b0ee880b43c95bead91eaccea3c37c59266ee",
+   "Mars Assassin 2"
+  ],
+  [
+   21532,
+   16,
+   "3cd138fe5c177dc4f4e8227b060e61eb2861db1b10213e9f0dfed206c4a7acfc",
+   "Mars Assassin 1"
+  ],
+  [
+   21600,
+   20,
+   "1feea4cc7ca9e5a66af19133cd7ae8612fe16a1f06f92cad2061ad52966253e0",
+   "Mars Slasher B"
+  ],
+  [
+   21648,
+   20,
+   "41a3e913a7577bd46a243b85c1ff5055cd730599d881d5b722cf2757e7a55d40",
+   "Mars Slasher A"
+  ],
+  [
+   21720,
+   20,
+   "fc89a02466a2d4b6fa55aaf2fc096bacd7c3ea069a2b4f3a093b0a0f3aa2782d",
+   "Mars Warrior B"
+  ],
+  [
+   21768,
+   20,
+   "d673eb37499b43b3edba2ce1ac559477cf100e4ae4233770dddd6265282a256d",
+   "Mars Warrior A"
+  ],
+  [
+   21840,
+   20,
+   "ca7ec7614084e028ada87addccbb937201c8679f6c0eecc89f6ca01800adeef5",
+   "Mars Surveyor D"
+  ],
+  [
+   21888,
+   20,
+   "85372b75dee589a0421acd0a4d110c81871683821c4e4d527bf17f8be0eed94b",
+   "Mars Surveyor C"
+  ],
+  [
+   21936,
+   20,
+   "4bd096790825c529e6e61137e5e683a07f39f129e49f7c99e0c90d46b55fb2fd",
+   "Mars Surveyor B"
+  ],
+  [
+   21984,
+   20,
+   "1b59d36d43766089da4487dd41ee3c0b23af4a63330bb6061dc140bfb814d813",
+   "Mars Surveyor A"
+  ],
+  [
+   22056,
+   18,
+   "217dfa83a20566aab167e757212785418041dbbcedcfe99c2ed8ee5416d6c81a",
+   "Mars Classic B"
+  ],
+  [
+   22100,
+   18,
+   "de141b48d84bee949879ee0592b94995c639f2a1b42ecfd38c1187ea5036d532",
+   "Mars Classic A"
+  ],
+  [
+   22168,
+   14,
+   "26abee3626b98ffc2b76be02bc6096cc887e0168ac8c8937a48488f6e7394202",
+   "Elixer Troop B"
+  ],
+  [
+   22208,
+   14,
+   "6b983cf3ce17ffa89b2c80424e479e746e736809d1fb82ce15732eef7ac21e02",
+   "Elixer Troop A"
+  ],
+  [
+   22272,
+   20,
+   "9affd88368326c9253f2eea689c612b0c99f8dec71ac4a259bd33a9d715d4ff2",
+   "Elixer Command B"
+  ],
+  [
+   22320,
+   20,
+   "1e390061e83e46d7fc47d5fdb3eed88fafde50e42f738800585f3993f721389d",
+   "Elixer Command A"
+  ],
+  [
+   22584,
+   8,
+   "6c84eb74bad6dbe8ac16c838e437cf7dc98336dc4d996d52d222b9295b408da1",
+   "Goblin"
+  ],
+  [
+   22644,
+   8,
+   "67d0f4ac5bc4432bfe26b73eb4032f9b45dd997d481e33a7e8b9d92c618859d8",
+   "Worker"
+  ],
+  [
+   22724,
+   10,
+   "e6d0834149fbfa5d90f5f1052e4f7bb472977e154102badf38965b80051e9bfa",
+   "Booster"
+  ],
+  [
+   22784,
+   18,
+   "4ce04315e7a01bb305098306f56209ca83e7da29b123dd8fefb2aa987ac08218",
+   "Mars Crusher"
+  ],
+  [
+   22852,
+   18,
+   "1b780d5d2cc097290e84509cd6ceff4b012f3bdbcbddfc144c829607be49e5df",
+   "Mars Gigantis"
+  ],
+  [
+   22920,
+   16,
+   "b0b4218930998850e7105a52437ca699515cb3ceb221163157fdf41fe542aa0a",
+   "System Guard"
+  ],
+  [
+   22988,
+   14,
+   "c8800a852b4180ef65ca5724d2f9f4ef8e24cf5a4c11546880ccef0ae994ed6f",
+   "Elixer Core"
+  ],
+  [
+   23052,
+   10,
+   "546f7f61baf0df8585acb5a212065c9e9fd8fdbab29384a3e2b4b0131b92d4e4",
+   "Throne"
+  ],
+  [
+   23112,
+   10,
+   "7acc2920cc164f124aac79d2f284c0101b854ba480b75b8948c2a6ca6b728089",
+   "Emperor"
+  ],
+  [
+   23172,
+   8,
+   "445529bf31cb648c8cda8875db8d100b8721251520d9e0f5a38dd7dd4ffc2455",
+   "Elina"
+  ],
+  [
+   23232,
+   14,
+   "8f4645e8d9e8ec20d1c3efef4357425c8418908befeb8b751355df52e8b000a4",
+   "Elixer Eye"
+  ],
+  [
+   23296,
+   14,
+   "c5b24e94f4f05d5dc110434d084ff81da884c530c61b3bd211e8de5fcb31971d",
+   "Walter Gear"
+  ],
+  [
+   23360,
+   16,
+   "53ddae3e01aedca74f8f3520564b2db3125d82b27f993cecb4373ac25d97505d",
+   "Ares Emperor"
+  ],
+  [
+   23476,
+   14,
+   "8e9c8fba51dac63658b88794b0fa4b116d9e7211b56c0051a06ee9bae7b32240",
+   "Fortress 3"
+  ],
+  [
+   23540,
+   14,
+   "efb2306ddd1c256e7c4e0d7266e2f96fef2064e26feabab69d2fc0c88fd2e553",
+   "Fortress 2"
+  ],
+  [
+   23604,
+   14,
+   "25dd751109a6a4a04ee9a980f8aac34663c250b77bd31db867ef7b2450010596",
+   "Fortress 1"
+  ],
+  [
+   23668,
+   14,
+   "35e32fa990a0e5f89e31db852c9f8150d6cb8033cf1d71a35e70492f839c2aef",
+   "New Sauer"
+  ],
+  [
+   23732,
+   14,
+   "a327be6c844167682b7089cffc44ce3ba5a389071a3ead7bb3e8e36abddac3f3",
+   "Scherzando"
+  ],
+  [
+   23796,
+   10,
+   "5c2a82fd534024fc90da0e292af2fc4a6e7244dc4fcc32ef8d0ece4bb7803d57",
+   "Agitato"
+  ],
+  [
+   23856,
+   12,
+   "beb9242a9264d864464a471fe6590b0e061c03156be541ce21fc433155529622",
+   "Pastorale"
+  ],
+  [
+   23920,
+   12,
+   "04224c9794f0657fbb3d30b23d687b7829a8de18f2cad0950d2ee7e4ed905c85",
+   "Spartacus"
+  ],
+  [
+   23984,
+   12,
+   "05414be657982a48d79086cc06ef0e5784664aa14f910d92b95c46140bb98faa",
+   "Walrus 2"
+  ],
+  [
+   24096,
+   8,
+   "3b607de95c8f9ef4dc413101f04384b9c41c2949059143667df3a911cf9abcde",
+   "Moon Gen"
+  ],
+  [
+   24156,
+   16,
+   "3e0cb383949b8f28b2eb0e571adbb2c13641a38e172f79ccdf30d3104b20f3d1",
+   "Tabur Comet"
+  ],
+  [
+   24608,
+   12,
+   "d2541cf57eba2f48d6b91f210c96b5b0fa11b3c5fff1658fd39e4a4cf54645f7",
+   "New Edge"
+  ],
+  [
+   24672,
+   16,
+   "0de7907e0f0842f493398a44d8ca88dff04d9434db3ec5a072391352f5468fcb",
+   "New Cyclope"
+  ],
+  [
+   24740,
+   14,
+   "d77123c834e3d9614d3e41c4f381601b495f2fe31232f00f010773697395e09c",
+   "New Harpy"
+  ],
+  [
+   24804,
+   14,
+   "72b3a38c8adbd5cd65760c4dfe2879e049fc05e0e814923997db7a93bf371956",
+   "New Brave"
+  ],
+  [
+   24916,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   24976,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   25036,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   26692,
+   16,
+   "a5d3ee79256a96fb6d3e84addf59f4208f05f22da1a4d25ac58ede3744953582",
+   "Moon Twister"
+  ],
+  [
+   26712,
+   16,
+   "36914e7bf9d997f0e3cb2a6e63e3f26e5504a9b34c2d7cbe63c8b2a57438034f",
+   "Triple Thrust"
+  ],
+  [
+   26732,
+   18,
+   "70468d21877c4c9d321c85e9d7638e4bdc5e538074f279964a6b67d01176f8c0",
+   "Flying Fall"
+  ],
+  [
+   26752,
+   12,
+   "aed5454f7c1fb3cd10e314e54d6c478c11029c9926bed93e6b463c85f6148c07",
+   "V Slash"
+  ],
+  [
+   26768,
+   16,
+   "9fdc5218b36b2571dbfc6ff763b3a4e1a8a46ad020e28c1d6372cdb3efd8dd3c",
+   "Iai Slash"
+  ],
+  [
+   26788,
+   14,
+   "c69a09febf6cc8858f985a20fb328d0ca9449ef3fb313112d97252127f1ae6c6",
+   "Wind Mirror"
+  ],
+  [
+   26804,
+   18,
+   "43c8e080c9c53da8feb7d27d327ad7e404d06bc147e59d6ab4afdb39f0e9e15f",
+   "Spinning Viper"
+  ],
+  [
+   26824,
+   12,
+   "b477eed6a280c0d44d2890b5fcc62cabe8a8ea29fcd694fca5c739e345a1f4b9",
+   "Gear Thrust"
+  ],
+  [
+   26840,
+   16,
+   "52a9d340cfd0c2778abf04ffbd8a5451b7df4d0e527bdc4ceb6dd60617e8cf8d",
+   "Heavy Slash"
+  ],
+  [
+   26860,
+   14,
+   "b8c8b54b5659c05adfbdde6ff59073017d61bac38303526be694c2f6e594f8dd",
+   "Level Swing"
+  ],
+  [
+   26876,
+   14,
+   "778b7e2826aa8ded3e7ca68e23f0ff97b944fc4edb1e304c128bd3c4a26a34de",
+   "Gear Slash"
+  ],
+  [
+   26892,
+   18,
+   "33567282006197d240701cd1d5d48992a710c4a34a673b23a6eea63a9928653f",
+   "Shoulder Tackle"
+  ],
+  [
+   26912,
+   18,
+   "1a831264e1edd172177ea484edf4d4a574d7ac19a8d615118d0fa055072efbe5",
+   "Vanguard Charge"
+  ],
+  [
+   26932,
+   18,
+   "7c25119a672d7d53a078bdd73d73c4b044386943d49b7b83b7d5edd56cb18131",
+   "Dolphin Upper"
+  ],
+  [
+   26952,
+   18,
+   "9171f07894d4a7c21a71d5f4728d54633898aa0aaaa83e0b37132e27d45974d9",
+   "Somersault Kick"
+  ],
+  [
+   26972,
+   16,
+   "6d80272bc79ecd6edd56f71b13d07170aaec7b154b182ec5726e1727f91bcc90",
+   "Gigaton Hammer"
+  ],
+  [
+   26992,
+   18,
+   "9799f3df9886f9c89c2468c98332709fbda2be6e4f4ba653906be08a90da0a50",
+   "Rolling Sobat"
+  ],
+  [
+   27012,
+   18,
+   "8c0370c34aac4ac87e902eb6f1e435a2708d7c1452ed0601b5f00c73012f7164",
+   "Raging Upper"
+  ],
+  [
+   27032,
+   16,
+   "330478863c0d749f7228af66e74c8c34848c9234c4e8ee449967d731f72984e8",
+   "Combo Hook"
+  ],
+  [
+   27052,
+   18,
+   "87b85dbbc0ff0c571cb9038d56d2c79f4ded2751e6d08acb9572baef4ffb393f",
+   "Combo Upper"
+  ],
+  [
+   27072,
+   12,
+   "a1f0bc97718d949d52b417f7664c329ece394985aed0908ed096bcc22f15948d",
+   "Gear One-Two"
+  ],
+  [
+   27088,
+   14,
+   "d9dd7bef7d36231d64c9f433bb2b808d36c89a6f928ffae848cc233125b2b8c6",
+   "Gear Straight"
+  ],
+  [
+   27104,
+   12,
+   "d3ec72befc534059ad537b3f58dd49d00aaf3891761023c09424ad6f801b0ad8",
+   "Death Glaive"
+  ],
+  [
+   27120,
+   18,
+   "9b2b7abbb26846f54ff3aa7719958691880ac7d82e6aefb5b6a2d7da95ef1c3f",
+   "Hurricane Lance"
+  ],
+  [
+   27140,
+   16,
+   "1eb5d00fa6591d111f0e684e3da17b2439dd2f0ce9abf465afe369ea7b9ba15a",
+   "Queen Bee Spear"
+  ],
+  [
+   27160,
+   16,
+   "aa4fcc9719859cb7b679e97701f68e8b9ef0c44a23f551bf2fc74be255e9f525",
+   "Heavy Tomahawk"
+  ],
+  [
+   27180,
+   12,
+   "03c2d3bf3efc7d979a7cc60a46e83b169dcd4651536622da9fb214cfe162b687",
+   "Level Axe"
+  ],
+  [
+   27196,
+   14,
+   "af0facd1437a9267676a034b51c4872ce2ee3b40f72c368266a941232854d746",
+   "Gear Crush"
+  ],
+  [
+   27212,
+   18,
+   "6636edd9c20c4b973a5e7603d63d1bb5dd552a4ffc3b15f1b030c0ea76d1193f",
+   "Volcano Throw"
+  ],
+  [
+   27232,
+   16,
+   "03db2e124347e5c1a124ac62237b724f5d882ce3b95ce76e5ab7f5992d9a715a",
+   "Hurricane Throw"
+  ],
+  [
+   27252,
+   18,
+   "be0453dc3e10b99cd68804f6b2848d90eaba842bd781ea8505ce420a0cde0271",
+   "Rainbow Flip"
+  ],
+  [
+   27272,
+   14,
+   "75d724593b1bd03a5291b6e31236bf35ef5afcb98b001132ffd855ad9e20d091",
+   "Back Drop"
+  ],
+  [
+   27288,
+   10,
+   "6aa0fa21be6f472d4ec7883e8462b903d50aa49e5415505f2a568cf498da2b2c",
+   "Gear Throw"
+  ],
+  [
+   27300,
+   14,
+   "8b6edf7b781a50dccf86b85d613f19c3c0f385e2cdc6e5d37f61d267b653dc85",
+   "Izuna Drop"
+  ],
+  [
+   27316,
+   18,
+   "0a871f1b6bf8aa957379f8ea6fe6fc90c0761a37a68c82c14de1324466aaf344",
+   "Gigantes Bridge"
+  ],
+  [
+   27336,
+   16,
+   "47b467299a23e08502419bc92c9ec6f9af39989f7276bf83224e4d648f7e81dc",
+   "Heaven and Hell"
+  ],
+  [
+   27356,
+   16,
+   "45a6f82fcab1d522a120879b5e6ca1a4af4be30400c5f1e10e0812b1c44a8758",
+   "Pile Driver"
+  ],
+  [
+   27376,
+   14,
+   "ab8a702632016baf3108a621f86408436074722954981fb6c7c923bb44ce0d24",
+   "Main Weapon"
+  ],
+  [
+   27444,
+   12,
+   "5e93886eafc6e623bab2cb183d1a27ce82c591d920df2ec8b9cb98ef3fca2405",
+   "Sub Weapon"
+  ],
+  [
+   27484,
+   14,
+   "0453d8cfa44376ea882ac94107f83629dd0a97cff744568b935eb185019a7cb0",
+   "Melee Weapon"
+  ],
+  [
+   27500,
+   12,
+   "35df9bade3645c70be839c9e0d2979a30d434fe820a3e63ba3b47897173299a5",
+   "******"
+  ],
+  [
+   27532,
+   8,
+   "3093f696f13ce30fb67ecbbc70a4f214f791bcb73371a64401013483e17da95f",
+   "Items"
+  ],
+  [
+   27544,
+   14,
+   "a4440eb2d59b28ac014976ed01d7d8767d3465ad9f55117e2c7595216084abfb",
+   "Generator"
+  ],
+  [
+   27560,
+   10,
+   "b1e60f871453f84ffe295ad48e7953ef9ae80e1024bb1e4f90feef7d3d559a94",
+   "Upgrade"
+  ],
+  [
+   27628,
+   8,
+   "0b3d6e191a7b76efc57aa2a70bb6716229c9839b9ad3c334537f7f86adacd5b1",
+   "Sauer"
+  ],
+  [
+   27640,
+   14,
+   "a327be6c844167682b7089cffc44ce3ba5a389071a3ead7bb3e8e36abddac3f3",
+   "Scherzando"
+  ],
+  [
+   27656,
+   10,
+   "5c2a82fd534024fc90da0e292af2fc4a6e7244dc4fcc32ef8d0ece4bb7803d57",
+   "Agitato"
+  ],
+  [
+   27668,
+   12,
+   "beb9242a9264d864464a471fe6590b0e061c03156be541ce21fc433155529622",
+   "Pastorale"
+  ],
+  [
+   27684,
+   12,
+   "04224c9794f0657fbb3d30b23d687b7829a8de18f2cad0950d2ee7e4ed905c85",
+   "Spartacus"
+  ],
+  [
+   27700,
+   14,
+   "575a010b2aeecf9ecc9a0a8e8686a840e3a5f7e126f48ca02a21371a2e032a33",
+   "Mars Hyper"
+  ],
+  [
+   27716,
+   14,
+   "843f16f5b428dfdbe858c15804be4ebafedb1bcb4baabea1e435c0d1214f5568",
+   "Mars Maxim"
+  ],
+  [
+   27732,
+   18,
+   "4ce04315e7a01bb305098306f56209ca83e7da29b123dd8fefb2aa987ac08218",
+   "Mars Crusher"
+  ],
+  [
+   27752,
+   14,
+   "18e8fa04db18fe1b49644774cf0b8216dffc6d73951389bb51dc13f41bb6d746",
+   "Mars Sonic"
+  ],
+  [
+   27768,
+   16,
+   "e1e2f5d849e640dba83c9a98faebad4378214a014ad636fda3be745adc34068b",
+   "Mars Impulse"
+  ],
+  [
+   27788,
+   16,
+   "4a4b2e6cacf30a5532f8c9a272ceeeb629f2eba7d5de73137cc44240b47ce17a",
+   "Mars Speeder"
+  ],
+  [
+   27808,
+   14,
+   "beeb33dfd9fdda0c91adcc4ef102e8db9dd57b982bda70acb81992a809599876",
+   "Terror Blade"
+  ],
+  [
+   27824,
+   14,
+   "9898bf0e9fbd80f9844424b079b04dc637cbf0c3b4e43019a68a615f91582b42",
+   "Jagd Blade"
+  ],
+  [
+   27840,
+   14,
+   "66a913f7a7dcfe066ae435fea8df638091b001cac4fc59fdcdef1225a9876585",
+   "Mars Blade"
+  ],
+  [
+   27856,
+   16,
+   "337e53b8961a0cea7576981e33c1a5b002221edb409845edab53d65de055132a",
+   "Mars Blade+"
+  ],
+  [
+   27876,
+   16,
+   "c1d391194e6a75ad8857ce539d9e4b0148540b4d889c7c3186ec8b88fb7dbcb8",
+   "Mars Slicer"
+  ],
+  [
+   27896,
+   18,
+   "630c9e824ef1dc3277594c3035c6cf2b0495ba50b7efab5351b201c6cbe71327",
+   "Mars Slasher"
+  ],
+  [
+   27916,
+   14,
+   "1609d1f482514b08de10ce3722df0735f10d3106c688850d614f1606597b720d",
+   "Deep Assassin"
+  ],
+  [
+   27932,
+   14,
+   "e95e45c5bd9f1c0caf7aafc1ae531838cfe589fdf74d4ad39bba01c291757d26",
+   "Grass Assassin"
+  ],
+  [
+   27948,
+   14,
+   "c1d84a52e773bfbd532c1472b525f0ec99f2426d80220c97e4d3379e6194fe9e",
+   "Mars Assassin"
+  ],
+  [
+   27964,
+   14,
+   "ac04dbba8b48178c2fcf0a25bf2d2e63535099fff18af3b46292bc0a8b9d7619",
+   "Terror Killer"
+  ],
+  [
+   27980,
+   14,
+   "93838ab610995e572425acf03be09bdd3cab3a5681edab9346619fa9217e6a49",
+   "Jagd Assassin"
+  ],
+  [
+   27996,
+   14,
+   "6c8cdd08f53841e4c62b0c7208d690c4b4e9b62da4c7c2655ccc8e740ae6ec57",
+   "Stel Assassin"
+  ],
+  [
+   28012,
+   16,
+   "01d0522f46525d72d587a8d04165cc5db37cdb581e4e0ea2a10f526d4200ae0e",
+   "Mars Trooper"
+  ],
+  [
+   28032,
+   18,
+   "b7ee5a164fa36390ec2909143af348f25afddfd0177361563ae685080caac132",
+   "Mars Warrior"
+  ],
+  [
+   28052,
+   18,
+   "1b780d5d2cc097290e84509cd6ceff4b012f3bdbcbddfc144c829607be49e5df",
+   "Mars Gigantis"
+  ],
+  [
+   28072,
+   14,
+   "e9c71f16875e3d28b6dc12ce1d90a359a109d5bd9a5c2e63e467b382e9b9e2eb",
+   "Mars Diver"
+  ],
+  [
+   28088,
+   16,
+   "bcbfb4f03c2184391fe8c2797e1236dfe2bc83e53363c02a6d13636d9f3994d0",
+   "Mars Assault S"
+  ],
+  [
+   28108,
+   16,
+   "7a43851d97a074251b341723f38b56940a91a001462d3d6a70018124f9047be3",
+   "Mars Assault R"
+  ],
+  [
+   28128,
+   14,
+   "e990144999aad28c47d3a7cca1db45c463ccba407edddc6d7057b1d0e2ae95a7",
+   "Mars Assault"
+  ],
+  [
+   28144,
+   14,
+   "23083b5ea40c8ee28c8eedab8a8eeee9129e794218d9ce6cd6bb43a09495abe7",
+   "Mars Colonel"
+  ],
+  [
+   28160,
+   12,
+   "4d71e36fc0f878988a284a72a01854e29bb3cf0ebc686093ee6fab7e9e721693",
+   "Mars Surge"
+  ],
+  [
+   28176,
+   16,
+   "c26c8f6d4850a3f084e84e2e42fae55bedb137e9c375ed8f64949675135b789a",
+   "Mars Commander"
+  ],
+  [
+   28196,
+   18,
+   "0877bdbb675a3dccac09d8235eebf55d0f238f2160df4a1bd35e3ad9623f89de",
+   "Mars Surveyor S"
+  ],
+  [
+   28216,
+   18,
+   "b3cbf58dedf64306401ec17fd837f12b99daa1af266a8295d7882570e3cb6d4d",
+   "Mars Surveyor J"
+  ],
+  [
+   28236,
+   18,
+   "212b8b80d0a5d55e43cbc4ae1f97993224a184b058a2b0f722b67c7ca0dcbb2d",
+   "Mars Surveyor F"
+  ],
+  [
+   28256,
+   16,
+   "d4ec5cbf70d1aabf9a864d80ac6445d09c3972e98d013b7f90057a53b12bee8f",
+   "Mars Surveyor"
+  ],
+  [
+   28276,
+   18,
+   "c2dee5e53f65657a4d89a3518130a4e3cda02f442f71b6fa7bcb78e16f9681ae",
+   "Mars Classic 2"
+  ],
+  [
+   28296,
+   16,
+   "8c86e47129197dc4bb4e214be6000ddeeba8c0213baa4c5610273d055c2c06d8",
+   "Mars Classic"
+  ],
+  [
+   28316,
+   16,
+   "5880618dabda3aae3bf9cce3bb4f45c218d12889cf42f0373795dc3c553f35f3",
+   "Mizel Crawler"
+  ],
+  [
+   28336,
+   16,
+   "e7dd0601f5a52c3b215fad542129ccda2539b70232aa04937a8c94f1ddea9fd0",
+   "Malice Crawler"
+  ],
+  [
+   28356,
+   16,
+   "4517f30269e84b16670df19aee312aa6c875bb03aecedd962de423b244c9d4af",
+   "Mars Crawler"
+  ],
+  [
+   28376,
+   16,
+   "e9f1e31da22b20311e1a3dddce2b0d4e1ee3030c237e41c786971c0886d17b04",
+   "Mars Tracer"
+  ],
+  [
+   28396,
+   14,
+   "19c2a95741196813da67c0d9b040a477c0b87bdcab66542a05492695069c7d1c",
+   "Mars Worker"
+  ],
+  [
+   28412,
+   8,
+   "ccdf3168c94561d4177d346de6f2289658d1cc5f8e8020bf0fe6830e0f858a64",
+   "Goliath"
+  ],
+  [
+   28424,
+   8,
+   "fab3ee3fd46017056d5bce38f863a99d865c354b7ca52fba733a03d83f1949e4",
+   "Slug"
+  ],
+  [
+   28436,
+   14,
+   "23783e37e684c146d34bec40cd990643685334235ac0e05679222f7ab8aadf6b",
+   "Sigt Troll"
+  ],
+  [
+   28452,
+   14,
+   "ca5e703f9c1fb1d69b140ecd377ee33aaee4f1ade65dd87ce2afbe19b3efa3af",
+   "Ruger Troll"
+  ],
+  [
+   28468,
+   8,
+   "adf9986d5e251d4ab40a0ae99ed7056a6be25885a4e1912648f423541512368f",
+   "Troll"
+  ],
+  [
+   28480,
+   12,
+   "2017c11ddb7e4dfb978b4bee90519b9dcc17684e087267f30e2518181d44a3ac",
+   "Hellhound"
+  ],
+  [
+   28496,
+   8,
+   "6208574e48aed2644996c4a8825ab36243fc8325acabd8d5166b4dd40c610259",
+   "Hound"
+  ],
+  [
+   28508,
+   8,
+   "e352f820dfb30fd69c3b1b2645ba521cdeac99fb2461523b4381159676b8946d",
+   "Frog"
+  ],
+  [
+   28520,
+   16,
+   "6d5a48acce7eec803cfd7e5d9ce40d07ceda17a24c1a1e9e8f1c19bfdd695f42",
+   "Wisp Python"
+  ],
+  [
+   28540,
+   16,
+   "ffe7aaf8583e10f7c0f049378216fc1a1c92ef36180936f014e2014f1e7304fb",
+   "Wisp Grande"
+  ],
+  [
+   28560,
+   8,
+   "85787c2f81eed9c422ac4a3fa86114e49a3e420925d3d2bddd9b13ef3d6f9752",
+   "Wisp"
+  ],
+  [
+   28572,
+   12,
+   "badc95bb2b33339412921dd3aa5583a50bdbd7fa81be6d779e79ca6643042795",
+   "Heavy Barrel"
+  ],
+  [
+   28588,
+   12,
+   "cef58167b29d59db865dc85ad7c9770b816f977ecfaf8b0085adff4f7a9bcc55",
+   "Mid Barrel"
+  ],
+  [
+   28604,
+   12,
+   "c7fce7e22f328cdeb6f355cdc41138dbfc1c5d6828946ce4c423b94695c7d7a9",
+   "Light Barrel"
+  ],
+  [
+   28620,
+   10,
+   "7b63e0042dd4d39075ee6864412f26b763dca6b4810123e197155951b567eaf7",
+   "Dinosaur"
+  ],
+  [
+   28632,
+   10,
+   "2a0086fd91f6f8c80adbf9ba0b18893594a793279cee6c9f1eb670e238d50120",
+   "Geryon"
+  ],
+  [
+   28644,
+   8,
+   "fc16821d6a66cc1ace0c9fbdd28cae04e8e7cb3c1df84e1b2acc3b77a037f7ad",
+   "Raptor"
+  ],
+  [
+   28656,
+   14,
+   "30423b7a2ede21c9cdc6423605020dd7d0ae4a3d966779bd147baf1f25d2f82c",
+   "Steel Helm"
+  ],
+  [
+   28672,
+   14,
+   "a16b3cef98e5dc89679cad361ba38bd4914b9d553256d5bb63301098a59fb9aa",
+   "Iron Helm"
+  ],
+  [
+   28688,
+   14,
+   "08e48176a906ed82c61faec3eeb8c92c6026e5908d1521407c71225aa4d3a8b1",
+   "Bronze Helm"
+  ],
+  [
+   28704,
+   16,
+   "c9a61cadd3c80c1aa329afa88a072d9d976279b84b9329d3ce2391f203605161",
+   "Colt Tweezer"
+  ],
+  [
+   28724,
+   16,
+   "d372b9a2ba219f42f4a98dc617a3c9da2d39165c31f0e923ad0780b01561ca84",
+   "Omega Tweezer"
+  ],
+  [
+   28744,
+   10,
+   "cd76aeb50662c7fee17f0bc235de45198d0561e10d353b9564740c036c918fc6",
+   "Tweezer"
+  ],
+  [
+   28756,
+   8,
+   "6035f51358fe7c6e8783c1d956636bbac2bbfb584ce6f358c27f16f183398e85",
+   "Behemoth"
+  ],
+  [
+   28768,
+   8,
+   "08c9a5938a368de123d76c490b506574ec86fbd2a76b4687ff08c2db76eb4370",
+   "Taurus"
+  ],
+  [
+   28780,
+   8,
+   "554421d3d94f044c62b79fbd5cdfc53f7cac4feb00b7b9655e1a3085439f1e85",
+   "Ox"
+  ],
+  [
+   28792,
+   16,
+   "9b35e368c60b0926462dd12b066bf82a0af0bcc2132364c4c8e88f8b60b602a1",
+   "Famas Legger"
+  ],
+  [
+   28812,
+   16,
+   "ac6b017914ef0035f6d22bafe6c4a0d65d85bdf8ad457f78cc269cc1eeb9451a",
+   "Sturm Legger"
+  ],
+  [
+   28832,
+   8,
+   "68f4c154de9c643bcf2f467b1190ce005ff0e377c393ad808136064a0d3db92e",
+   "Legger"
+  ],
+  [
+   28844,
+   10,
+   "c189c08a6621cf8b4d267200323620ff7d9d3214ce17381add9fb9509dbfa680",
+   "Scorpio"
+  ],
+  [
+   28856,
+   10,
+   "1648383a1ce70cc8ace4ed431d96301a34272041463a56195e6d9722fc56b11d",
+   "Spider"
+  ],
+  [
+   28868,
+   8,
+   "16418a9b50b791dc48514a35c42bd9a8d5886373bfa2ab537d501d17cdd85b9c",
+   "Beetle"
+  ],
+  [
+   28880,
+   16,
+   "4817bfe1b98afa9f0e5d63917ca0a2bcbeb2391d2cb42b51028951cc0859825a",
+   "Elixer Heavy"
+  ],
+  [
+   28900,
+   16,
+   "e52d6648ffa3832affe3566e15f0bc50b1b3a4ce1309e9d9bdaf08020865fad5",
+   "Elixer Guard"
+  ],
+  [
+   28920,
+   16,
+   "4754f8cf6949ce19098831d2475da0c0b36a56ee6fe0ef2068877aa03928c766",
+   "Elixer Droid"
+  ],
+  [
+   28940,
+   16,
+   "9f67e581e16c517f4d708329d99798880245e84f66d30e3ce821c72f6bc067fc",
+   "Elixer Doll"
+  ],
+  [
+   28960,
+   8,
+   "6c84eb74bad6dbe8ac16c838e437cf7dc98336dc4d996d52d222b9295b408da1",
+   "Goblin"
+  ],
+  [
+   28972,
+   8,
+   "67d0f4ac5bc4432bfe26b73eb4032f9b45dd997d481e33a7e8b9d92c618859d8",
+   "Worker"
+  ],
+  [
+   28984,
+   8,
+   "3b607de95c8f9ef4dc413101f04384b9c41c2949059143667df3a911cf9abcde",
+   "Moon Gen"
+  ],
+  [
+   28996,
+   10,
+   "4885d23599d29f6a9a20640662d94113becec23fffb179e04a601055b55e161c",
+   "Harpy+"
+  ],
+  [
+   29008,
+   16,
+   "3e0cb383949b8f28b2eb0e571adbb2c13641a38e172f79ccdf30d3104b20f3d1",
+   "Tabur Comet"
+  ],
+  [
+   29028,
+   12,
+   "d2541cf57eba2f48d6b91f210c96b5b0fa11b3c5fff1658fd39e4a4cf54645f7",
+   "New Edge"
+  ],
+  [
+   29044,
+   16,
+   "0de7907e0f0842f493398a44d8ca88dff04d9434db3ec5a072391352f5468fcb",
+   "New Cyclope"
+  ],
+  [
+   29064,
+   14,
+   "d77123c834e3d9614d3e41c4f381601b495f2fe31232f00f010773697395e09c",
+   "New Harpy"
+  ],
+  [
+   29080,
+   14,
+   "72b3a38c8adbd5cd65760c4dfe2879e049fc05e0e814923997db7a93bf371956",
+   "New Brave"
+  ],
+  [
+   29096,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   29108,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   29120,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   29132,
+   8,
+   "5cd08a68c147bc856fbd05673b71d20cc595cdce85baf84e5505de931f747f19",
+   "ID Scan"
+  ],
+  [
+   29144,
+   22,
+   "1e9c42ee2961c5ca9d781e140c955d666ba84e9bb7d70b42729b9c641e6d82ca",
+   "Satellite Ray Bomber"
+  ],
+  [
+   29168,
+   22,
+   "6496c82f492ceb8c6632de7b2b9be329e5c855fae3fff7e86e378cae83a860d4",
+   "Pyro Wave Bomber"
+  ],
+  [
+   29192,
+   22,
+   "377c5ee6bbd7eaf68130773a90352edb7dcaa1b0022147173fb2d3e2930cebdb",
+   "Corona Spear Bomber"
+  ],
+  [
+   29216,
+   12,
+   "e9bef7337b96e37cfac50816e036e7869b0bd986ef1a6469f739bb990ed2f647",
+   "Full Restore"
+  ],
+  [
+   29232,
+   12,
+   "518e2b377ee73bc33000804f9d2072ba41a2121cf8602f50fcb35a6aef6963d6",
+   "Combo Repair"
+  ],
+  [
+   29248,
+   10,
+   "fee3068c99f414dffbcd869e4ca045280bf3c813d5372a09f139e04e14fc1194",
+   "EN Tank"
+  ],
+  [
+   29260,
+   10,
+   "2daa371ad84b5e75b3d7afd01c578593d927eb92372466684b59127a789f0da5",
+   "EN Bottle"
+  ],
+  [
+   29272,
+   10,
+   "b331ae79d8be54e12a4a78ce0d7ffb82c457d0d4b0596d12c93aa7854be951b0",
+   "Gear Fix"
+  ],
+  [
+   29284,
+   10,
+   "8c63ab51b0129aedd05fcb8b2a1595a3cef17efe51900add15ade66726a63f92",
+   "Gear Aid"
+  ],
+  [
+   29296,
+   14,
+   "a5e0ecb5e2e7f02cf273ae261db1f48e8ed98501921444cb9aebd1bf2ed8de7b",
+   "Upgrade 16"
+  ],
+  [
+   29312,
+   14,
+   "6c0a3a76706712314b4fc81188aed2995054894f3510d2857e7697bbe881d98e",
+   "Upgrade 15"
+  ],
+  [
+   29328,
+   14,
+   "510e021afaae8fd17a5174e597894cf6dd8d6ec34542cd9e9f29f55d74922f6b",
+   "Upgrade 14"
+  ],
+  [
+   29344,
+   14,
+   "b6491ad6ef8df7026185250d88cc38583a08e23a723550f90d2d0b6163e9ac40",
+   "Upgrade 13"
+  ],
+  [
+   29360,
+   14,
+   "2f1166a81e0ec4083f1450d30c69f234b41ec8ac12055f1bb41e0def4c2b19b5",
+   "Upgrade 12"
+  ],
+  [
+   29376,
+   14,
+   "2003a50545671f422ff946a8c08fe45d406d416dc8ab826e563a1c39bdb6fe2b",
+   "Upgrade 11"
+  ],
+  [
+   29392,
+   14,
+   "8412bed741708f11357615bd48d5371682546285853a7b27ea36f2e4ab3ba9d0",
+   "Upgrade 10"
+  ],
+  [
+   29408,
+   12,
+   "bcc052a189614f273f4e3d3074942b8e6507b51e72435990d0f020ec1a4ee1ac",
+   "Upgrade 9"
+  ],
+  [
+   29424,
+   12,
+   "3ee746dcb59e55096025b7b14b1a972a237d2fb098f068d0d9325323a7122d57",
+   "Upgrade 8"
+  ],
+  [
+   29440,
+   12,
+   "7418cf968242096cd4ca203ba7e6ab44e3be43f4141cb114b166cde0de70068f",
+   "Upgrade 7"
+  ],
+  [
+   29456,
+   12,
+   "f5e1f7a51c9074e553c69bd4af3fb1d448f069f03ec06b290faf0e2eb5204076",
+   "Upgrade 6"
+  ],
+  [
+   29472,
+   12,
+   "19a126b9f037b2d0279a4b10ed86a614fcd0777c4314f0e9c67766a5a4deff80",
+   "Upgrade 5"
+  ],
+  [
+   29488,
+   14,
+   "018260b2457bd527986016ede1973c71cfb231376e35b0549e24346c56940578",
+   "Training Part"
+  ],
+  [
+   29504,
+   14,
+   "ab1873aea3671ca457f87012f519b0356cc64c5b8cf9b7b231f15205c828f8ae",
+   "Fortune Part"
+  ],
+  [
+   29520,
+   14,
+   "fcdc1020e37934a48e9681758887837aa239b468f8420e8ef3ac127f71ebe523",
+   "Upgrade B"
+  ],
+  [
+   29536,
+   14,
+   "b95260b42565b8c6bbd98825c7151cec1d7e1341db088ac5a4befa15f45a0905",
+   "Upgrade A"
+  ],
+  [
+   29552,
+   12,
+   "ab2419a1aa965de9ec38075e62d5b2dbd0dbc7f1a1ddfb2f5654fe8e0e83faa3",
+   "Test Gun 1"
+  ],
+  [
+   29568,
+   12,
+   "000137820b9f16ce6996877fa2138fe919afcccc96150405f255447cc6e3fc26",
+   "Auto Repair"
+  ],
+  [
+   29584,
+   12,
+   "4e22d2ed0404263322b9c92eddcdd9ecfc013c37916d3b797e720c3965540eb0",
+   "EN Shield"
+  ],
+  [
+   29600,
+   12,
+   "fa6c16b990752bda6839f8bd7190a889c383492e175f4f763a7826a4aa9a524c",
+   "HP Reserve"
+  ],
+  [
+   29616,
+   10,
+   "ef481a76c4514c7c52806499beb2aaf56121c58a28239f6f48fbbb5f07bc8938",
+   "S Cannon"
+  ],
+  [
+   29628,
+   10,
+   "0f733b8165fd6cece7cebda61f61a837abc61ef8cf931d3e7e1bfcf35caed63f",
+   "Killmany"
+  ],
+  [
+   29640,
+   10,
+   "bc7b55c5bc23f62eb994e514eb88c4b2b556d40af9cbd03e5fb707d450b24574",
+   "Mons Meg"
+  ],
+  [
+   29652,
+   10,
+   "a4b3faeb49cbd23bc93f9eca43370caadac797decc24eb7f52645b4b3360efd1",
+   "Procyon"
+  ],
+  [
+   29664,
+   10,
+   "8292eb04f2a4ec67e42ff9b9a02a4b9718ce427e39d5f53d1213288f5dc1c697",
+   "Cepheus"
+  ],
+  [
+   29676,
+   12,
+   "da16b196b05f9d1718f9525cd820d81bdf561c05eb58ba0e278a9714829fcde7",
+   "Float Bomb"
+  ],
+  [
+   29692,
+   8,
+   "4f02381daac8ca70e38656653a1715e2f1e9e36d051e7615b18887a514215702",
+   "Wall"
+  ],
+  [
+   29704,
+   8,
+   "3b5825da4e40f9f06cb5d4767d3c87810bbb42ecb0fb0f7860c16d35faf40352",
+   "Napalm"
+  ],
+  [
+   29716,
+   10,
+   "752e94bdce653021868b900f1c8690426d99cc24325807cfcc00bad2bff44f5b",
+   "Grenade"
+  ],
+  [
+   29728,
+   10,
+   "50ee0247ceb320846d3913747b34470e97131e87a12641e848f34d147778561c",
+   "Poseidon"
+  ],
+  [
+   29740,
+   8,
+   "14a69fdec6c58b57658f01bb02f54c5aeab7f784bacc5657a32ab10ecd3c9bf2",
+   "Triton"
+  ],
+  [
+   29752,
+   12,
+   "761b11e526a8a5f4fc04ce224767c0be005d5f56e37d9607fbab75f5325f779c",
+   "Salamander"
+  ],
+  [
+   29768,
+   10,
+   "751ac508bb8d20390052bda2d10caba02346f9292ea61180bb75dde7ab3611b4",
+   "Wyvern"
+  ],
+  [
+   29780,
+   8,
+   "5afddf85bc4d91dc567815932941fa04a1356f574db49f3ad95c8031ad3a03ca",
+   "Dragon"
+  ],
+  [
+   29792,
+   12,
+   "bb0a477f24263f7a68eec338ea6041b66f5eaa7e395587766341882e4a4e8c41",
+   "Search Wasp"
+  ],
+  [
+   29808,
+   10,
+   "31325537bd93ebe3015c4094d64232bd7c387c1b1cbb3358006535e6a67d51df",
+   "Search Bee"
+  ],
+  [
+   29820,
+   12,
+   "f678b9103afa74fa51d6ddebe90f2f665547c4be6b5b1d3be04916397fccdec7",
+   "Search Fly"
+  ],
+  [
+   29836,
+   10,
+   "59495736fff977aa4e07cfc2a69876d6cde9bb7422503105a213067f2dcbacdf",
+   "Ray Cannon"
+  ],
+  [
+   29848,
+   8,
+   "b73d57fa0d5ab17276a06593e645a8a96cbada6885cba3d6e09a51f7fdec35c8",
+   "Sirius"
+  ],
+  [
+   29860,
+   8,
+   "eb173175e23ad52c99ea2cb43810599270fe34b78b8c6a1f2edc73d241b7c609",
+   "Pegasus"
+  ],
+  [
+   29872,
+   8,
+   "26334c2a8ea29a8962e6e56d4d49317b1057e5d877274fff922b4a04cf18c2e4",
+   "Orion"
+  ],
+  [
+   29884,
+   10,
+   "6fd39fd67e7930b92e9184a586c8288b79edfbfdf3c63a94d14c3bca4a016faa",
+   "Anaconda"
+  ],
+  [
+   29896,
+   8,
+   "859d75e140bceb75a31c7e304f8b2572024ea0bd0327460671cc91d0d38c4f29",
+   "Python"
+  ],
+  [
+   29908,
+   8,
+   "fc7079e378d53bab04b823d33ea59a1a7662281e85a20cb420c1192049ad7ee4",
+   "Rish"
+  ],
+  [
+   29920,
+   16,
+   "7200b42a7b4dfc42fca93aacb46aa70e5f685d6289795f1c83c9d073373de09c",
+   "Mach Collider"
+  ],
+  [
+   29940,
+   16,
+   "c937f7d0f6425ca6d78651efe39d73fde61fc988ea2013649262f9d0454fb168",
+   "Ray Hand Cannon"
+  ],
+  [
+   29960,
+   16,
+   "092cd8b437078e3cc41db9dba027cf859d4c8267752ee2b39fb7fb2ae52978e3",
+   "Pegasus Rifle"
+  ],
+  [
+   29980,
+   12,
+   "1455d77bd6c73a8b328de87c3ac219b685832299d21d2e7f222d5d4832566c93",
+   "Tarantula"
+  ],
+  [
+   29996,
+   12,
+   "c26e980071bfd2b692178b7b977d7d0564eb41bff38af03c97d1966ae269737c",
+   "Scorpion"
+  ],
+  [
+   30012,
+   12,
+   "a599ca8f3ef2b1290d8992433c3772f8b1eceb641b8cf0fd3d54b1324318479e",
+   "Centipede"
+  ],
+  [
+   30028,
+   10,
+   "ba5c710324415c837240c1e281cc00e6f748733e830c59091af539496b9d469e",
+   "Riza Mini"
+  ],
+  [
+   30040,
+   16,
+   "b5f3356fd1fd7a64c205d4f0c8d02776c640e9edb34ef220e56c83c6a7540f99",
+   "Orion Assault"
+  ],
+  [
+   30060,
+   16,
+   "be0ed0166067732756ae1370b6712b291f37c2d8d57e3a945e52b5f904768cfb",
+   "Rish Model F"
+  ],
+  [
+   30080,
+   18,
+   "f645329832381a359d47fd9b14f9a28fa7563e8022deaeba7a5d7622cab4de5e",
+   "Royce Auto P13"
+  ],
+  [
+   30100,
+   16,
+   "91d8cabaaa56e0037535b7f9a787c0608bb0be5b44fcca8e9e58e8912d686de2",
+   "Radi Revolver"
+  ],
+  [
+   30120,
+   16,
+   "795e32001e5558af87bca66853f241afca47a41eceda049631ac00cd116bea61",
+   "Damascus Lance"
+  ],
+  [
+   30140,
+   10,
+   "e7839da743852bce2a6d95891c95477dcd001e7d64d271761f72afe422fd9101",
+   "Partisan"
+  ],
+  [
+   30152,
+   14,
+   "a1f2e23bfb4f2857954bb291af875b254766bf32c90b0a8617c2c3e90db5005f",
+   "Plasma Claw"
+  ],
+  [
+   30168,
+   10,
+   "a4f7e12c515b98bfed981e191e0926149caec30fe33476c5a1a83b26ddd312da",
+   "Drill Ram"
+  ],
+  [
+   30180,
+   16,
+   "1f770443e663a644eeb88b5fdf13b4d06db43685315851be91ef3bc94154bea8",
+   "Spike Knuckle"
+  ],
+  [
+   30200,
+   16,
+   "40c94524aa247aec9e1f65df59f1284106bc6c7aa2a8b0c368490f14dfde5673",
+   "Damascus Axe"
+  ],
+  [
+   30220,
+   16,
+   "5d563ad27cece8ad7f3916e3d8e51ca756219629f76fdb93f96f6f152604b914",
+   "Burn Tomahawk"
+  ],
+  [
+   30240,
+   14,
+   "aea3ef955e7342a12f7ccf00f8358b998b90fd5a4e5ab9c126af10c5b6ef15bf",
+   "Masamune Soul"
+  ],
+  [
+   30256,
+   16,
+   "cf2e648a1f57777e1b2bdefe4b2acbf2fb794b1d9a68069f67db80e6bd64389b",
+   "Plasma Blade"
+  ],
+  [
+   30276,
+   14,
+   "6552790ff9a8ac6f11ea7f4f1e508e88df272f746547e530abffb2281d363322",
+   "Beam Blade"
+  ],
+  [
+   30292,
+   14,
+   "ecdbea6b5ea27486bbe9d7f6789b08c2c13e36665c8542154b109740d4254da5",
+   "Heavy Blade"
+  ],
+  [
+   30308,
+   8,
+   "9e426f3e710491db63b712b870990d49161f2f7275cf83cd808499f03b2a4e20",
+   "Blade"
+  ],
+  [
+   30320,
+   12,
+   "71814fdbf35d7a2125921bc72e9d08d2145820255a134acb3b87277c1559a87b",
+   "Battle Knife"
+  ],
+  [
+   30336,
+   10,
+   "97fa00d91aa41124d39e0a0f7b87f88982087b2c515f062fdc30c98f18c24a17",
+   "Gear Knife"
+  ],
+  [
+   30348,
+   10,
+   "69adbe2dfb1fa4feed6dee5b064c482569ebc88ea943cae1a6d08225c6271929",
+   "VS Power X"
+  ],
+  [
+   30360,
+   20,
+   "f2fac8d2ce8ebb620e2956e1c0c6149427e391704e7f25f500dc0f7cb0d234c5",
+   "Power Generator 14"
+  ],
+  [
+   30384,
+   20,
+   "1bc95247234577d9076bb913871ffb37870dc241944e63ed932f1178beeacdd0",
+   "Power Generator 13"
+  ],
+  [
+   30408,
+   16,
+   "d5ea945fc8299ce174120b07a269ca73365ba87c78b22b078efeb51c1af2fa01",
+   "Undulator"
+  ],
+  [
+   30428,
+   10,
+   "fcc5ff97dd1f9d848109dbc0858811b3aadcf9ce7da9488c38fd76d018340929",
+   "Cyclone"
+  ],
+  [
+   30440,
+   16,
+   "64240e77592cfbe8c124ff197be9e70f6eac03e83cd6eb10f708615b3d244efe",
+   "Magna Axion"
+  ],
+  [
+   30460,
+   8,
+   "49a992be5c9ecf5290cc95e89f33422e91bc33fd3ba9d4854b7fdf9cf5abeda3",
+   "Divine A"
+  ],
+  [
+   30472,
+   8,
+   "4e92c69fdf1b3fa9e306ef11d45fccb3068a4bbd2c978e8a6e69f9581396c990",
+   "Kongo 1"
+  ],
+  [
+   30484,
+   10,
+   "efebca3aa47be3864b985455e06975e59644fc0ae01993a566f657b1186831ee",
+   "Power Nova"
+  ],
+  [
+   30496,
+   14,
+   "93799e98d6c2fcd49d9c905f7c2cb4fc57eb70dd339b0cfd5b1d0b270dedb950",
+   "Power Torque B"
+  ],
+  [
+   30512,
+   8,
+   "6e7ef438263d742a3dc7aaf59e0af081f861d6a9554c84a2f70d034852c2ec49",
+   "Ubar"
+  ],
+  [
+   30524,
+   12,
+   "a5756731ce78df18b9080a5dae27ff33a5fb53ff36120ad01d2595a0d3e0a940",
+   "Power Kemoo"
+  ],
+  [
+   30540,
+   8,
+   "bb1f409d6ddf516beafcd966241b9d4b2ee9a9991e5eca513bdfcc2b15a208ae",
+   "Titan"
+  ],
+  [
+   30552,
+   14,
+   "164b411b3c665e4aa69c56ed72722a51bbd7f78551a0c8b886dd67e3c3562a26",
+   "Andy Power"
+  ],
+  [
+   30568,
+   10,
+   "ca96e8c709f8f05cd3006c7eba2b4656a377854ae3c4b20529fccef28a508ccc",
+   "Jacob"
+  ],
+  [
+   30580,
+   10,
+   "b16344ef001ada9948cbb8db2660f5d7e768a735428b1c80ad10cead7e9aed7b",
+   "VS Speed X"
+  ],
+  [
+   30592,
+   20,
+   "138719b09f2a8fc85840b49f8d37db97ed7d3654f1e74dbb184b18561d3fd56f",
+   "Speed Generator 14"
+  ],
+  [
+   30616,
+   20,
+   "b147242c540690a836e09d3a595e1ddb3c4020ad57ddacfa0cbe0b6e57daca80",
+   "Speed Generator 13"
+  ],
+  [
+   30640,
+   10,
+   "b4d9a6151bc7c9828a3b1621f15238b472f449f7dfd31ee8c25ec9f78cc6a1e3",
+   "Wiggler"
+  ],
+  [
+   30652,
+   8,
+   "c45ad652e4ecd55eb390dd884c7a16c7159d566e9bdee6ab7055c367d7434a3d",
+   "Sonic"
+  ],
+  [
+   30664,
+   14,
+   "597bc6c911ac11b68476464eca683adc923fbd6057f207290d9db7d6d4866388",
+   "Magna Tachyon"
+  ],
+  [
+   30680,
+   8,
+   "51fa22d7f77518fe0aade0a03875a0b80645011c3ef15174e171ca96ef7d5f7b",
+   "Speed B"
+  ],
+  [
+   30692,
+   8,
+   "323118f35e73fd371277b205bad8f2d78d8da5fb0c08ed8025c8548e47eb72f4",
+   "Gale 1"
+  ],
+  [
+   30704,
+   12,
+   "fcd9af82f7eaeaf19446bf5840440bf2d2b554f57f2fef502568385025db6848",
+   "Speed Nova"
+  ],
+  [
+   30720,
+   16,
+   "9aed1590b472bd7e918d391d5b2f49a4e44e8ffa9673ef02568061b882e39e20",
+   "Dash Torque B"
+  ],
+  [
+   30740,
+   8,
+   "5d4b2a5b444720182468a16a406041a53b438e432d0cd6ab8a5685cf6e817693",
+   "Mycenae"
+  ],
+  [
+   30752,
+   14,
+   "247d93cc905768c346da87106ddbcd44f1cfc9dcec27d11ebebc53b759f8f22b",
+   "Speed Kemoo"
+  ],
+  [
+   30768,
+   8,
+   "cd4866b74e603e97ec2cf28114a856d01390e03f0487f34a714060b88c808ba1",
+   "Idaten"
+  ],
+  [
+   30780,
+   16,
+   "4d1531d5ec9f8cf2420c12964cbe6cdc856eeac6532f1e02dc4194ea0ccb16db",
+   "Andy Speed"
+  ],
+  [
+   30800,
+   8,
+   "4dba4d8ffb764255f86b1bb26a96e7e46edda000f1b86b59a73a7114b9cc122a",
+   "Misha"
+  ],
+  [
+   30812,
+   10,
+   "4d75e7d077f9f5f947d3cf723ecf5632faf0eee9cfa649c79f06feb8ce888edc",
+   "VS Armor"
+  ],
+  [
+   30824,
+   20,
+   "73dc6504f191bc1b0baef0b7b0ea7cf3aadcbc1dc31af69533280aa209db5b30",
+   "Schwarz Shield"
+  ],
+  [
+   30848,
+   22,
+   "34b01d4e433e4c1d15666dae44204e6f67bdbb636d98afcc92672c412d628140",
+   "Multilayer Armor"
+  ],
+  [
+   30872,
+   22,
+   "95115b2ee624811ea5d888b107aa0a7bdf9778be3ff1c14378e6b6e83eb6b09d",
+   "Reactive Armor 2"
+  ],
+  [
+   30896,
+   20,
+   "8d4180982a23d050a62c1b1ac90d5023462c14616253330b7434d31c73e5f3e8",
+   "Reactive Armor"
+  ],
+  [
+   30920,
+   24,
+   "91da227e4b4460da56ce941d4345885a12f116d3a62dedd5f7c85c579f6cc871",
+   "Snaplock Armor 2"
+  ],
+  [
+   30948,
+   22,
+   "a694971d59894c9ed1dc5c14a304578ae26656a3cc3198f29ad9f0b455522ae5",
+   "Snaplock Armor"
+  ],
+  [
+   30972,
+   24,
+   "53543587566750368d5fedba8f13de990fb0afeec9ffe1bb118195f9924bf894",
+   "Laminated Armor 3"
+  ],
+  [
+   31000,
+   24,
+   "ef83f1b1d67d9d27fe7a9861feab9aee93b4d831624248bbc2557ae6fd88cd95",
+   "Laminated Armor 2"
+  ],
+  [
+   31028,
+   22,
+   "ee68be38bbb54d03e231f45105dd502cc762d537a4c9e458867cbfbbe69b7066",
+   "Laminated Armor"
+  ],
+  [
+   31052,
+   20,
+   "02f804fdf74e482458cb792d653a1814f76170535fbb0bd41dd7607047561e4e",
+   "Spaced Armor 2"
+  ],
+  [
+   31076,
+   20,
+   "8d161ca0c80fdfa7e578fc46c4d587ddc89aa645578006f146d230f19c125623",
+   "Ragnarok Armor"
+  ],
+  [
+   31100,
+   18,
+   "1f6c65d7b6441812f9bbd8aa83e39d377dace078a45f512a29a08a60c80f630d",
+   "Spaced Armor"
+  ],
+  [
+   31120,
+   10,
+   "e6f0d6ae67241588245da00715e1b11f8eca426fce0f3056d020320c98330616",
+   "Armor 2"
+  ],
+  [
+   31132,
+   8,
+   "7ac6a48b1ce82d68b434b3396b6d1f1b3ba2e6c12a135bedc3be429908aaf92f",
+   "Armor"
+  ],
+  [
+   31412,
+   16,
+   "e9fbcb0419d593b72cde8dcb82b731b725818f502b3bd636312da4c2be373794",
+   "General 25"
+  ],
+  [
+   31432,
+   16,
+   "16a7259a7559a5b7fd2fb27fcd2a365229e57e233a4e698675f92c567df34784",
+   "General 24"
+  ],
+  [
+   31452,
+   16,
+   "0e22c7e8e9ebaae22a6abff3f94e88fe295cb7c022cee7d5dc013d7113140233",
+   "General 23"
+  ],
+  [
+   31472,
+   16,
+   "fa26b293106c65bdaaa6b143da1994da50fd0710249696307ea1a9592a391313",
+   "General 22"
+  ],
+  [
+   31492,
+   16,
+   "648b688de60d2d96b7f16caad904715d2d6d569ef1d5028cc7486acbd63d38ff",
+   "General 21"
+  ],
+  [
+   31512,
+   16,
+   "11f5cba82d7d3857574cfa810eb29c9a2535f18d1ccf2c5a164dec5f3779f4c8",
+   "General 20"
+  ],
+  [
+   31532,
+   16,
+   "81c53e44a0e82dbc6ecf4440973019933999c763fcef316a37dc65068800b978",
+   "General 19"
+  ],
+  [
+   31552,
+   16,
+   "b8627f697bb22ccffc8acbd9839d9fd8008f5279929d36831758fbad57f41e99",
+   "General 18"
+  ],
+  [
+   31572,
+   16,
+   "d53dac27439bdef0e760348b7bf3876c686163c0f523e74da9091a23782c58ec",
+   "General 17"
+  ],
+  [
+   31592,
+   16,
+   "9556e3967aaf8e3349aca06b7e37f3b094e6b1ff2207b5ef3e36c8cd5f914e00",
+   "General 16"
+  ],
+  [
+   31612,
+   16,
+   "c4c291d68a2c43aebc10b33771c308e58b756fd64b0191df3721d42dc123e628",
+   "General 15"
+  ],
+  [
+   31632,
+   16,
+   "291bf42f8badcabda3f9477ead4f416d059f23807fe8b78ac8fc2cb3701234c0",
+   "General 14"
+  ],
+  [
+   31652,
+   16,
+   "9ca4aedcdc273f636e7be59e00d7aa6ac0f53255152e2e4453e34ab85dc2d342",
+   "General 13"
+  ],
+  [
+   31672,
+   16,
+   "c178ea9aac935fd4937ce88f706933e4294d38701477f0c50e48e9182895a74f",
+   "General 12"
+  ],
+  [
+   31692,
+   16,
+   "11afbad1ea977e81cb557c79ca175095e772b908ef2a24e6a51d942b8fd77971",
+   "General 11"
+  ],
+  [
+   31712,
+   16,
+   "93ab0b2155245a1983678e6a8478ff96bbf2ebdd60a955e2e5f8459635e828ff",
+   "General 10"
+  ],
+  [
+   31732,
+   14,
+   "700d2fdd5b5443953c5085653c26badfeceeaee02300109137c7943b61db3afb",
+   "General 9"
+  ],
+  [
+   31748,
+   14,
+   "404bf36bf96edc96f51ed0fe93a69e797d5990bc1cfe8f615c78b3f3560103fd",
+   "General 8"
+  ],
+  [
+   31764,
+   14,
+   "7f4154dfad6d003f95cc6eee0e9f256d7a52c11f6f39e19024b281886994fea3",
+   "General 7"
+  ],
+  [
+   31780,
+   14,
+   "5fa699deb5ae781367ddb86f27e3740917a1b9b7c39ae640b082f55f474e9a1e",
+   "General 6"
+  ],
+  [
+   31796,
+   14,
+   "7c2bef6d60284d69b015535562be1d5a78702f824dd9da68b084151d768ddc40",
+   "General 5"
+  ],
+  [
+   31812,
+   14,
+   "bfba03546b4b1507a5ebcb0f054955efec107f36ede328d573df0109d1f4f566",
+   "General 4"
+  ],
+  [
+   31828,
+   14,
+   "05e55be762a0236b66be8099e7fe2a12c89d57af1dbb8ee9163983b6895fcf07",
+   "General 3"
+  ],
+  [
+   31844,
+   14,
+   "b781ecc3a97814ae060a6ff8ea375564958fe11fcf200a43cb43f308ec5faf36",
+   "General 2"
+  ],
+  [
+   31860,
+   14,
+   "e250a75b49be62dc437a2b94f49a0803e3927e762733c6aff051bb1c23abe69d",
+   "General 1"
+  ],
+  [
+   31876,
+   10,
+   "76c3dc89dc3bcb41d47c9251dab97166bfe79d15a57533f97db529c05579ae7d",
+   "General"
+  ],
+  [
+   31888,
+   14,
+   "4dad160f015da1e8887577f8999e4b2e1a855879bd5f71d524e357fe61f5ae27",
+   "Power 8"
+  ],
+  [
+   31904,
+   14,
+   "80ba7a91ac4f949853a144c61e0f5e77982eba4b85e3d5fdd58a08a959467d68",
+   "Power 7"
+  ],
+  [
+   31920,
+   14,
+   "5caa083d9d358d43802429a3ba7bf0a2436e0e17ae0870ff5f8b6167cca8405d",
+   "Power 6"
+  ],
+  [
+   31936,
+   14,
+   "efe15351c2bf783936785cb02dde305a1954799bb6be716473b86b59ffe24ed3",
+   "Power 5"
+  ],
+  [
+   31952,
+   14,
+   "dd86fbaaf70a5abd6056f2dca2fe4f39bcbe1c6c4701a744a4e0c6d02cef074e",
+   "Power 4"
+  ],
+  [
+   31968,
+   14,
+   "220acdfc88a119343d051a52140e1edef084bd7e4e17c8888498ea73f3ad21a9",
+   "Power 3"
+  ],
+  [
+   31984,
+   14,
+   "a700f83e1b610d76a3f21e3d3109329ea3a7de12e8e1a0877a188548f97cb1c1",
+   "Power 2"
+  ],
+  [
+   32000,
+   14,
+   "49af245b04849618d553563026531a603c7ed3c9333e5e3f5381c8c06a0c9695",
+   "Power 1"
+  ],
+  [
+   32016,
+   10,
+   "b880f40e15be954d9e05853e3246b670d02d1f4d29625e2431d717a1fdca2007",
+   "Power"
+  ],
+  [
+   32028,
+   14,
+   "6307c0039a5ce942e44eda275285fa88be474f579685dfbea76e2fd7e7c8cfea",
+   "Special 8"
+  ],
+  [
+   32044,
+   14,
+   "d3dbdc82aad78d525cdc1494f532486d4cf051acd131d4d127a0e00d490580b8",
+   "Special 7"
+  ],
+  [
+   32060,
+   14,
+   "516d85c1835ebb44f810dea835352eb734643a8ffdfc6bd999ae64e3311c3de9",
+   "Special 6"
+  ],
+  [
+   32076,
+   14,
+   "1d25ebad0230daa18c1f27ad18467469d4bc8a311c29d1c0a52f3d16c3d7b0e1",
+   "Special 5"
+  ],
+  [
+   32092,
+   14,
+   "0b09df531aabff54d4e362e74401f82615be6b5c69160de126885a492b2dfc6c",
+   "Special 4"
+  ],
+  [
+   32108,
+   14,
+   "95a1b6e66131e987f70ed53e6482be5b6070bb31e8859e7f2c28b5c3cfca360b",
+   "Special 3"
+  ],
+  [
+   32124,
+   14,
+   "064159d15306ac9ac9f51e6720f5092bbd39574b5df9678341bf1f270c434c58",
+   "Special 2"
+  ],
+  [
+   32140,
+   14,
+   "591344d5d6cc758584c9b1689220791541fd6d14bb43901a51d21f0e11ebf62d",
+   "Special 1"
+  ],
+  [
+   32156,
+   10,
+   "e8700b9bdf398eb916a3d02b3e6793179afc8c463ebfceb16ac28cde6ad71101",
+   "Special"
+  ],
+  [
+   32168,
+   14,
+   "5670158111893885a0b7ee4eb48297a1eacd593e58eff3ed37758a2b4587852f",
+   "Random"
+  ],
+  [
+   32184,
+   14,
+   "0777e5694ddd1cab1da282a234b2b7a28b55614b5622301a1de0f1721207a4ba",
+   "South Seas"
+  ],
+  [
+   32200,
+   14,
+   "bfec24de078f130c13b1783ef2979af1901d351d7dc7528f4aade64bd44260a7",
+   "Old Factory"
+  ],
+  [
+   32216,
+   14,
+   "ad8f4df983fc86bdbd6ddc92fb4c4f867236a907e68a71fc00465c93cc51d916",
+   "Meteor"
+  ],
+  [
+   32232,
+   14,
+   "8827e2e471ff85c7334ae6e8d5c50d0a91e389e7519a912ea47f34faed91f289",
+   "Battle Ring"
+  ],
+  [
+   32248,
+   14,
+   "ca9d983594aad88c71089416493715d6644d667dc151d4d3cf155d7c60c57c70",
+   "Snow Peaks"
+  ],
+  [
+   32264,
+   14,
+   "8b01088194ca614293dfc3256c5d84cb10ee16c0379a712665c51b472b92a0a4",
+   "Arena"
+  ],
+  [
+   32280,
+   14,
+   "ebb3430811ac9ed73dea42cd91ef43789d259f1f022304607f8963ecef00a5a1",
+   "Night City"
+  ],
+  [
+   33020,
+   10,
+   "52695facd2cc2b958e12dca7a624565ef7d2d33c3a3e7c8b51aefe33f54ac68b",
+   "Colosseum"
+  ],
+  [
+   33080,
+   20,
+   "e01226be885d468f349c3a130c63dc8b114008b5b3c87d417ba75781dab486e1",
+   "Battle of Phobos"
+  ],
+  [
+   33128,
+   10,
+   "05c2557aee9389fb192db7ba97a4005c63d77b7e12ea6d12eb60bf287d7728d7",
+   "Capital"
+  ],
+  [
+   33164,
+   14,
+   "9d20245b87b7328c34ec44686ba511b386bdcb28a2990048a1ed2557a6330b0a",
+   "Tunnel Run"
+  ],
+  [
+   33204,
+   12,
+   "5702a0489fc31ea185a120fa86f87b5ddb3805bb3193c282b85604d0e45320af",
+   "Mars Landing"
+  ],
+  [
+   33244,
+   8,
+   "65c298b43014e97be871b1e2e7027d39ff179a79ca0f918fb05eeb192426e845",
+   "Bombs"
+  ],
+  [
+   33280,
+   12,
+   "d1522713dbbfc437886ed4bc743021610bde9df716c46ba4ca455a9057885e27",
+   "Space Battle"
+  ],
+  [
+   33320,
+   10,
+   "2ce23f43618f8640ebd034fc0d014fbbf0dd2088dace9ba17ecd1805fd436c4b",
+   "Daha"
+  ],
+  [
+   33356,
+   8,
+   "c18c5c1b6ad8ec1cf0909f89b59031bc8b73ab149faa0548b94b50ba4d8c1785",
+   "Ruins"
+  ],
+  [
+   33392,
+   18,
+   "2526362b049d73d98d3017cd12af4efd477f9fd228f51af88d2a5af8277c7df6",
+   "Chase Momolita"
+  ],
+  [
+   33436,
+   14,
+   "1cb8ddfd7d92317079ab3762ec3f82931a96be1d6a3304931578458dcc712e73",
+   "Momo Sortie"
+  ],
+  [
+   33476,
+   14,
+   "9375d15bcb9f1410abcb315cf4275c5d61ecbd15203c93f668b367b38cc8f69b",
+   "Nayu Sortie"
+  ],
+  [
+   33516,
+   18,
+   "ffa3f6375fae26cc1d1ff6780e0af2dcb7b9c7a49ff320e6ae9434ba30c6cdda",
+   "Jonny vs Seek"
+  ],
+  [
+   33560,
+   20,
+   "f95d723a8188e58aefbb0acf5133ebbc4350c371e63f7559feb7a98cd55be80f",
+   "Raiden vs Zecta"
+  ],
+  [
+   33608,
+   20,
+   "754657bd29581f7815db4d0fffd3d38a021e3553b03c5c07fc1fcac8462cb03d",
+   "Sculy vs Mips"
+  ],
+  [
+   33656,
+   16,
+   "3e5bb52300b81a9ff5f74c80c06f64df71f2da38851053d957cc7c75fbd5d39c",
+   "Ken vs Grog"
+  ],
+  [
+   33724,
+   18,
+   "8efc44861ac68f74b5d6b87d78e9c407a52e7b0c1184313579924f0805ad096c",
+   "Raiden Farewell"
+  ],
+  [
+   33768,
+   14,
+   "864eaeb28306725db5772202e85292cd3b075310ba15f94c9d3700b8fe2e751f",
+   "Sculy Ventures"
+  ],
+  [
+   33808,
+   16,
+   "e940847a744e238732fcbf87e25983043798a4dba4ad71d2d187762b5464b270",
+   "Ken and Friends"
+  ],
+  [
+   33852,
+   16,
+   "729f9d9c5c89302277230cce729a584e4c0b78b8d063b205158fb63639518b47",
+   "Jonny Solo"
+  ],
+  [
+   33896,
+   16,
+   "2318de1477b0e144fea50bda5f71d5dcc99c0c4eb24fe444a70cf1c468bae06d",
+   "Raiden Solo"
+  ],
+  [
+   33940,
+   16,
+   "d6c4e1b8f537c0589a9d1da9fda419864a4d32f2ee9594cee0c6b2318e4ee45f",
+   "Sculy Solo"
+  ],
+  [
+   33984,
+   12,
+   "b6b5a3a30d868d649aa60623a99657c9ef908c13c032326b283589c1146753c0",
+   "Ken Solo"
+  ],
+  [
+   34024,
+   10,
+   "2b3e642dc66de97e9f74c5699e9187b0932702173fe648772d17a7666cdfaacf",
+   "SOS"
+  ],
+  [
+   34060,
+   16,
+   "9c7b5adf8fa8894f1c0519bb6f04d876010ff5de428af291af1e8956a68339dc",
+   "Nayu Challenge"
+  ],
+  [
+   34104,
+   16,
+   "a996bec1e484f00d6f6b726e4ff59d5b366f00cb282a21f1beb565a7e3fe681b",
+   "Meet Nayulita"
+  ],
+  [
+   34148,
+   10,
+   "0b77f9e62e0c288ce7a7935b8deac574c5f99343cfcb6be90361e024ee6fdf1d",
+   "South Seas"
+  ],
+  [
+   34184,
+   16,
+   "1123e972ee335634f4a74c54ad56272e3914a7d2809fa57168faafb908114af4",
+   "Kemoo Lab Falls"
+  ],
+  [
+   34228,
+   14,
+   "11115c91d85879f9a36711a7b00dd4739ea455ec642de83a29ed227d369f5e79",
+   "Gear Training"
+  ],
+  [
+   34292,
+   10,
+   "ff4909ad7405f95028a33cede0c1086177368e36223e292fb691a30c2aac3971",
+   "Prologue"
+  ],
+  [
+   34328,
+   8,
+   "87f4f6fc921980fa50b9e509f85c7c806f7cc83782afe0b33540c4f0318c4bca",
+   "Post M00"
+  ],
+  [
+   34340,
+   32,
+   "ffec236c02c280760c66e8395abd2a99078a978ef880850c8f5e7a4eb938cdf7",
+   "M11 Cooking"
+  ],
+  [
+   34376,
+   32,
+   "f4b6212d2923b0b8037f746976d674d31cb9ab8e2a0e510b2ea6345989ca9a1f",
+   "M10 Cooking"
+  ],
+  [
+   34412,
+   30,
+   "ba0bc7344d2fd6444f2c18496d18156c336506d13647c1ae98ac111519ce324c",
+   "M09 Cleaning"
+  ],
+  [
+   34444,
+   32,
+   "5374d3f370b9786bb408abb47da7f6505877dbd838b4d1d69842bbcc55fdcbcb",
+   "M08 Cooking"
+  ],
+  [
+   34480,
+   32,
+   "b65da7cbe2b7ebc1d15579f27863ca8cdf278f76b3d1ddfac0f58bf1a75ac6e1",
+   "M05 Pit Stop"
+  ],
+  [
+   34516,
+   32,
+   "decac2271b3f0408b57bfa124cb3041dcd8a50e2765053458b33cdfcb3bcd163",
+   "Debug All Rooms"
+  ],
+  [
+   34552,
+   8,
+   "8af7078ee8639f3b8f88d4d4e22b64c0c4505fd791e296a4de3e51e02dc18847",
+   "Post M29"
+  ],
+  [
+   34564,
+   8,
+   "9684a422f83e80aeefa04f0020fe93ddaebdeeab09364fd41512d83b1f21f412",
+   "Post M28"
+  ],
+  [
+   34576,
+   8,
+   "24db9120641904a5d7be8b68b3ec85d1bdbb625776f8df86d388fe89c375baa4",
+   "Post M27"
+  ],
+  [
+   34588,
+   14,
+   "e72f2214bb5e23243203eb5776e9ff882d2db5fcc102115b7ad14cf98a055dee",
+   "Post Shop 06"
+  ],
+  [
+   34616,
+   8,
+   "066f51561d9d4041ad8f1886fd058d77eb1866b9f89ae90d0581e1e03dde80cc",
+   "Post M26"
+  ],
+  [
+   34628,
+   8,
+   "aed368ec5c4337b0a91cb155fefeb1688d35da12388a57b78338888489c6ef45",
+   "Post M25"
+  ],
+  [
+   34640,
+   8,
+   "c8f44d95502f522325905eea7838e632ace8eb2d26a0813b35623fe20497b805",
+   "Post M24"
+  ],
+  [
+   34652,
+   8,
+   "28980cbecc731499203088dc3809e33817c8a51adbdc8b0ee605514366e870ea",
+   "Post M23"
+  ],
+  [
+   34664,
+   8,
+   "7994fc302e0a508360cd25cabe168644cf37cc0037ca7d24988815bba353c934",
+   "Post M22"
+  ],
+  [
+   34676,
+   14,
+   "3698722989534c5abbaec89db16ae2eff116c3ae8e9d357be3ef79f44dc52be2",
+   "Post Shop 05"
+  ],
+  [
+   34704,
+   8,
+   "f2066a44a4bb47316de205ae2d6133d3c7f54e6b5e6117c2dfe5764216628caa",
+   "Post M21"
+  ],
+  [
+   34716,
+   8,
+   "143844325c7b6ee8d5b6dbbc3a222bd68c74a71b37f942ca8629d5b62ced5abb",
+   "Post M20"
+  ],
+  [
+   34728,
+   8,
+   "430887bfb4b95e61d8bb4c27fc74e102ec87224cfb6316ad22450e5a433f589a",
+   "Post M19"
+  ],
+  [
+   34740,
+   8,
+   "832d4da494aecb6d37ce4ef11dbe29206dea6b0fd028a0762ae71c0e0c2d6a0a",
+   "Post M18"
+  ],
+  [
+   34752,
+   8,
+   "38b7f071ed3b629d82b268e977d03b3499b65588f8befc7fbb97e95ee49ec03f",
+   "Post M17"
+  ],
+  [
+   34764,
+   8,
+   "997c25cae7a6b6a9dc781b035dfa423f347939247d5d961f60503fb205aa3422",
+   "Post M16"
+  ],
+  [
+   34776,
+   22,
+   "80e16839f56decfeb01fb5ce848457a2c6f572b54247ec7686e6c3bd8e94edb6",
+   "Post Shop 04 ED7"
+  ],
+  [
+   34800,
+   22,
+   "3c9fdf03ea83cfb17a735bb1fbf35c16ead35b588946f75a271cd80fbaef9d92",
+   "Post Shop 03 ED6"
+  ],
+  [
+   34824,
+   22,
+   "ab0e44b47359690bd138c56a0ff64950f84fe53ed6f72b9e98478a889a9168d9",
+   "Post Shop 02 ED5"
+  ],
+  [
+   34848,
+   22,
+   "f39d4f4987be08ba98d368062137c92ce79b8239a0f903fc0c02a482f0892b82",
+   "Post Shop 01 ED4"
+  ],
+  [
+   34872,
+   16,
+   "dfd416e9c3db27c0cf0a376d54b99be38c73e43d78155963928548f34044dc89",
+   "Post M15 ED7"
+  ],
+  [
+   34892,
+   16,
+   "163b570579c4dd693cdce110e6d6546c5c08688e0401f5b3a78f1009baa217b4",
+   "Post M14 ED6"
+  ],
+  [
+   34912,
+   16,
+   "cc49664720035956090e1aaaaee51d1a2c14fa577e95df48ad3f809bf8a32de9",
+   "Post M13 ED5"
+  ],
+  [
+   34932,
+   16,
+   "3e14fb8a5f7c8da6d3b630610a48152daba1f0dfc0d6f69a1778fad1b8c0dd0a",
+   "Post M12 ED4"
+  ],
+  [
+   34952,
+   8,
+   "e12ca4bb1678dae2ea1031b9ad033fc031863b50087c14b54c7fd0fec9a6b96d",
+   "Post M11"
+  ],
+  [
+   34964,
+   8,
+   "4a16659011d42a1304421e9674e64457f8cdfab03c314694a5a083d5e8fd33db",
+   "Post M10"
+  ],
+  [
+   34976,
+   8,
+   "f148b7cb72e3346467c39ca3633778c682e7d7a08aa90fbae8042a1d729ed219",
+   "Post M09"
+  ],
+  [
+   34988,
+   8,
+   "91822fe0cdd07ed4337f16c23cc74f692689f96637e9b71ecc82b43c51738271",
+   "Post M08"
+  ],
+  [
+   35000,
+   10,
+   "277459bb451128ac6c6bffc530ad935ce4bcacd9c118f42fae7a5e1bbff0bc5e",
+   "Part 2"
+  ],
+  [
+   35012,
+   8,
+   "230c1c04368b81334bd383cfa66289ed550d959a5a9489c29ebd2e52d993c318",
+   "Post M07"
+  ],
+  [
+   35024,
+   18,
+   "4b98376405c7d4434d3311856b7a78aab09cde1c20217fa8a4d90741c63c7608",
+   "M06 Good"
+  ],
+  [
+   35044,
+   38,
+   "dce92948c4a5c6d52c15566acc6ff3b6d23d292502094ef37ce8667401725a57",
+   "M06 ED2 Farewell Nayulita"
+  ],
+  [
+   35084,
+   18,
+   "60682059a9d2e642491fccfc943c7fd1de162f5204692176c5844e3ea12407cb",
+   "M05 Good"
+  ],
+  [
+   35104,
+   18,
+   "bfa8b9642b39d90cad95eccc86bd9225b8658ee3628616fdd66225ebf3dc5727",
+   "M05 Poor"
+  ],
+  [
+   35124,
+   8,
+   "65930853c0f3bfeebcbec9f6ed16c0395419b3722eeb3fb929296432aa34b8c5",
+   "Post M04"
+  ],
+  [
+   35136,
+   8,
+   "6942930d01296fa1cf9f4089c4d59395aac71e9d3c2facba9883f05847f0aaae",
+   "Post M03"
+  ],
+  [
+   35148,
+   18,
+   "40728653ab47abae95e324aafb303cab48d3004d7ec867df1c27a40430297a87",
+   "M02 Good"
+  ],
+  [
+   35168,
+   36,
+   "a355f51dc4623a4b6a5875fe842c95d91d72c10998994cd051029fdeeb3089eb",
+   "M02 ED1 Kemoo Lab Falls"
+  ],
+  [
+   35208,
+   18,
+   "7ff5aa29bd7db5d6bc494a9c11eedd76429858c245d05b903852c98d649bb7ff",
+   "M01 Good"
+  ],
+  [
+   35228,
+   18,
+   "30135eba8a9372ba4a4b536a695513efae55719831039742392a0c2c27af3067",
+   "M01 Poor"
+  ],
+  [
+   35248,
+   10,
+   "480334eee018bbba786f1fa66f526230ceb7e7d09c328f08b1ad9520b5fb9e94",
+   "Part 1"
+  ],
+  [
+   35260,
+   24,
+   "c8ff43f7a676ea32c7c10540deeed5408ceda2c6665f1574f29b6e61f0a1c43e",
+   "Test Intermission"
+  ],
+  [
+   541248,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   541256,
+   4,
+   "c8d303c2f50448667ff35d428fcd8abba58608fef2f34055fbede1d2f5cfe0da",
+   "Mine"
+  ],
+  [
+   541264,
+   6,
+   "f67cd31ab07b64955768d6014be54d1b90f0716de53e59c9030b86420543c720",
+   "Octo"
+  ],
+  [
+   541272,
+   6,
+   "15862a187af82ead344a8e2c0814f36433c2c755b116f4e0dee551099c480adf",
+   "Skull"
+  ],
+  [
+   541280,
+   6,
+   "46b2a29ee73c0aeb6b6d8d59f14c5ced941d5c386dda9ce6b72ed20b75bff787",
+   "Ogre"
+  ],
+  [
+   541288,
+   6,
+   "77073c29f1001fddc681987dc0d9a8f6437c651dedf87f3a6e2233692da75ce4",
+   "Kong"
+  ],
+  [
+   541296,
+   4,
+   "0e51685dc5004b578f4bc1550a6aa477889e178e897eb8b649e528f401ae0cc8",
+   "Bear"
+  ],
+  [
+   541304,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   541600,
+   6,
+   "8902939b345703ebde44aeda06c169a6ded709652a939c42fbe553dbd5467f9e",
+   "Impact"
+  ],
+  [
+   541608,
+   6,
+   "84263870b6355dd9c09987653a6e58467b685242a77ff4dbb2a0c9d3f601b8e9",
+   "Gale"
+  ],
+  [
+   541616,
+   6,
+   "c71d33db3ffabb930c17f39ed6247a5c77ebe6facf0868b2513bfb869243e8c2",
+   "Homing"
+  ],
+  [
+   541624,
+   6,
+   "c0c522b875bbfd45c795729e380b49ea035dbeeec4b9d3fcc2a07e053cb47dea",
+   "Rapid"
+  ],
+  [
+   541632,
+   6,
+   "8e3ed72db7d6df55bfd314026e6fcfa7da837669851792a674d08d3fb8da33ac",
+   "Range"
+  ],
+  [
+   541640,
+   6,
+   "a9617802bfbcfca231d82050e1c55712172a8bb8a9a38d50fe53aa471a64cc9e",
+   "Eco"
+  ],
+  [
+   541648,
+   6,
+   "a8777e3a098c93b2b84fa9bb52094c687a3ad7d4db7ae32a92fdc4f0d12857e8",
+   "Train"
+  ],
+  [
+   541656,
+   6,
+   "00c1ec5f95528737d4e32db84d373156d49ee86d7b095b70d6c33d9d1f749d21",
+   "Lucky"
+  ],
+  [
+   541664,
+   6,
+   "fb94e26fe7754dc57517795e3096324289555de416bcedf6eacfe4dfbd37dcb4",
+   "Catch"
+  ],
+  [
+   541672,
+   6,
+   "f596c312c2ae1dd49b6a267295027fe5890ff527a273e256a9879a0f04b181d0",
+   "Thief"
+  ],
+  [
+   541680,
+   6,
+   "5c0e300cbdc1145ef495a3a9219dc6043f6258c83ad0ad7d3a58331da26a09f4",
+   "DrainB"
+  ],
+  [
+   541688,
+   6,
+   "625bbcad6d9e1cbb633e1c1f1e4aae16bf21c054327e0cabd63f41f5bb55b116",
+   "DrainA"
+  ],
+  [
+   541696,
+   6,
+   "cac62782bbfa127a11d99838d0dd7afcbd71763afe647c9604491df6f2a2a37d",
+   "Elite"
+  ],
+  [
+   541704,
+   6,
+   "19a5ca3380a341fa66282f1d40dd5c4cf3d649f612eda15161a036fb21ba8235",
+   "Charge"
+  ],
+  [
+   541712,
+   6,
+   "b510b06330834e71dfa525af00fb6cf9d4eefba8308bc0dea46402e3966f5fcb",
+   "Steady"
+  ],
+  [
+   541720,
+   6,
+   "485bf70e2b5a1ea83bac30832e10f133c4565cb58596a05c148315833cec3b39",
+   "Cursed"
+  ],
+  [
+   541728,
+   6,
+   "a3fb2f5bd9d468c015187f65dbe981f2497fa76146b6b14370218fdf44e28c75",
+   "Broken"
+  ],
+  [
+   541736,
+   4,
+   "2df67517091b05282af0704b64a2f14baca9a742b26eab3ccbb22309d3714879",
+   "Zero"
+  ],
+  [
+   541744,
+   4,
+   "b19dc445867c361c36dcfb2671ede75ede731e15a57e6e2a2e92618741c967e5",
+   "HVY"
+  ],
+  [
+   541752,
+   4,
+   "b5d6ae7cef655f9c37bdff73ec152e02fb66fdbc47e55746d7a4b903b2a0a7c0",
+   "Plus"
+  ],
+  [
+   541760,
+   4,
+   "734786f1d18a001e90baa24d9b192faad7b202684d6d4ed14e0482f40e577073",
+   "Mk2"
+  ],
+  [
+   541768,
+   2,
+   "57937162935a3f891b7bbd013bc0f7b5f90523e3cb0b96bfe90742efd284857c",
+   "+"
+  ],
+  [
+   541772,
+   2,
+   "30380502f7cc431c5a7800f53e4a7b6f122fee7d6efc8b5a5f01b67756142731",
+   "H"
+  ],
+  [
+   541776,
+   2,
+   "c436a8aaea5323cac446c5ad2f9f7ac1b774ab6410f775d7f4a45468cfbc22ab",
+   "R"
+  ],
+  [
+   541780,
+   2,
+   "afcdd00069e08685daa360b05f995309e262af793cf01af58dc574e5a55333eb",
+   "L"
+  ],
+  [
+   541784,
+   2,
+   "b0d48e4743036015c05bbf0be4163291867cee476c80c2f4320cd81b3fd8ffd4",
+   "E"
+  ],
+  [
+   541824,
+   4,
+   "75e3a8dda12b7e84d0f6c1365fdadd70d436452ed1bd351b22d93fe36f50576b",
+   "Arm."
+  ],
+  [
+   541840,
+   6,
+   "61e743cf2da8d0b1fb2f78e90e436f44800cdf779b4a762233f887d549af66fd",
+   "Sol"
+  ],
+  [
+   541848,
+   6,
+   "b5dd16158b5b395ab4ca110de3676a74c6f77a60feb7a5c1d95d6053e95f4059",
+   "Toad"
+  ],
+  [
+   541856,
+   6,
+   "f67cd31ab07b64955768d6014be54d1b90f0716de53e59c9030b86420543c720",
+   "Octo"
+  ],
+  [
+   541864,
+   6,
+   "1c505b6876f51ca662128349205dc301ad0d90c67f11d34c5ae930e02ac2625a",
+   "Wraith"
+  ],
+  [
+   541872,
+   6,
+   "f19089b73b15df313ed300f71473ba96982d25ee07ae73db929dfeee1da031e8",
+   "Wight"
+  ],
+  [
+   541880,
+   6,
+   "15862a187af82ead344a8e2c0814f36433c2c755b116f4e0dee551099c480adf",
+   "Skull"
+  ],
+  [
+   541888,
+   6,
+   "46b2a29ee73c0aeb6b6d8d59f14c5ced941d5c386dda9ce6b72ed20b75bff787",
+   "Ogre"
+  ],
+  [
+   541896,
+   6,
+   "77073c29f1001fddc681987dc0d9a8f6437c651dedf87f3a6e2233692da75ce4",
+   "Kong"
+  ],
+  [
+   541904,
+   4,
+   "0e51685dc5004b578f4bc1550a6aa477889e178e897eb8b649e528f401ae0cc8",
+   "Bear"
+  ],
+  [
+   541912,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   541924,
+   6,
+   "836e0d046e9fada9f4ed12f1a0be6b76d579c03aa8ac85d46044ff91f204d8ea",
+   "Cobra"
+  ],
+  [
+   541932,
+   6,
+   "2efa8d18a800b271a3e4a6ed6a8671124b679371915ed8ee46457098c2187e64",
+   "Riza"
+  ],
+  [
+   541940,
+   6,
+   "8a57c10688c14bc34cb462d8be81255fda96ddf9bab51f5b51e0ede9c4626245",
+   "Royce"
+  ],
+  [
+   542012,
+   4,
+   "0cafb422a0ba2161ed5fd4a7bc818b1db3bc63ed8caca72174decc841937ed5a",
+   "Meet"
+  ],
+  [
+   542020,
+   6,
+   "0b676d77759c1da157d00467124310315db79fa68174c7f4bcbf522c84bcee5f",
+   "Debut"
+  ]
+ ],
+ "EXEDAT/CARD.BIN": [
+  [
+   604,
+   16,
+   "38485b40d2b6c4034e1bd7d52bf50666840658a16ae8bdaa06daf3adb4fe0822",
+   "Unvisited"
+  ],
+  [
+   624,
+   22,
+   "35f320eccc23f550a7be9db12610a34e29b485bbc712fb70ab79f7a49c46f0e3",
+   "Goodbye Nayulita"
+  ],
+  [
+   648,
+   24,
+   "f33fa98a6839da930267bb54207020f7f67bbf01806fb3c6c6228002c60e4780",
+   "The Lab Falls!"
+  ],
+  [
+   676,
+   22,
+   "dbfe48b8bb535ef19871a7eb611209e963aa5b5dd5646a75de9cd748bbc2c526",
+   "Start Point 04"
+  ],
+  [
+   700,
+   22,
+   "e51042d669abe077c3070769c4df6a84104ee33be6cab0e8a6376426c3319ad3",
+   "Start Point 03"
+  ],
+  [
+   724,
+   22,
+   "52c9ef22fff6d23ae1daa9021bcb0cadde04c8f3648700c1b09daa9fe2a8a7ea",
+   "Start Point 02"
+  ],
+  [
+   748,
+   22,
+   "d624bc272277dcd86b99cbf5082c34b6034c955d7fda247089e789a7b712941a",
+   "Start Point 01"
+  ],
+  [
+   772,
+   18,
+   "eaf9456b304488da2a440a0cb2e1c74c217cdfd75d580ee21f9d1c812df62304",
+   "Gear Shop 06"
+  ],
+  [
+   792,
+   18,
+   "5e082d3d3d6159b9326337e3515d9acdc37b1b1c09925ca3f6a1dae09f30276d",
+   "Gear Shop 05"
+  ],
+  [
+   812,
+   18,
+   "d00b342acca13a78258cd6e74639f7af11005780de4ba1a1219b9bf4c27954b5",
+   "Gear Shop 04"
+  ],
+  [
+   832,
+   18,
+   "501ae52459a06e7300b4db739ba1598a2b741bedc7e0437348462787cbb4fcf8",
+   "Gear Shop 03"
+  ],
+  [
+   852,
+   18,
+   "5cd35ff6224bc91a82971db24630cd061ceb701a39bd8e19cfbf62af60d02362",
+   "Gear Shop 02"
+  ],
+  [
+   872,
+   18,
+   "96f1e29540734a0ee5d2f67d9dce274c6a480dfb0a6eee3e82b659958e34b82e",
+   "Gear Shop 01"
+  ],
+  [
+   892,
+   26,
+   "2ac225777412ba964b253313d58dc7824a74eb80ed1188fb5b7805f524b0997c",
+   "Phobos Showdown"
+  ],
+  [
+   920,
+   22,
+   "0f99c57f7c55c082c5d172e709133713dbc069b5c31f1e372079b271535ef4da",
+   "Barsoom Burns"
+  ],
+  [
+   944,
+   26,
+   "9044d5d3ae07882b6ac8e04a20dc9539f7d3d86a43dadeb30ead1ec25cca4d99",
+   "Tunnel Infiltration"
+  ],
+  [
+   972,
+   12,
+   "e65a05e587af8e5fbc034c6e4e30a19d28c9a9288e21538e767715488b9fa049",
+   "Red Soil"
+  ],
+  [
+   988,
+   24,
+   "38ed7256bbee90b81514232ac20130a3ad77d6376326bb0cba707fdc12da926f",
+   "Stop the Bombs!"
+  ],
+  [
+   1016,
+   22,
+   "5690fc447ac2faf760f0485bdfbdb0befd0380ddf08f9ae75c8801579cccdaf8",
+   "Save the Heliades!"
+  ],
+  [
+   1040,
+   20,
+   "7e126bbd4b7277eee9c0cd2dbe50de3f7a086fcb8cfef80e30294aee9ffafedc",
+   "Moonlit Tragedy"
+  ],
+  [
+   1064,
+   18,
+   "aea40419ecfae1cdc3cb2bd2cff8775993dd990329d58cd0e7f2b05c6ace4c82",
+   "Elixer Ruins"
+  ],
+  [
+   1084,
+   20,
+   "0595c012d39ccd1a1e99c414a912f8adad9aeb28efe10a54ff6c1381ab443117",
+   "Chase Momolita"
+  ],
+  [
+   1108,
+   20,
+   "ea4287098c3306a9fb1bcafd1b97f06ad1f40df9d151ee9c9e3c93c61eb6b42f",
+   "Elixer Envoy"
+  ],
+  [
+   1132,
+   18,
+   "30d2f85983e3c6553616165599332051332ebea9c1a3b2ed331e6411fd2761f6",
+   "Nayulita Sorties"
+  ],
+  [
+   1152,
+   20,
+   "8d2a0fcef40fc956c0ac497a4846215d3461e2e3867e3dec35ea7ae856298dfa",
+   "Duel with Seek"
+  ],
+  [
+   1176,
+   22,
+   "8d485cd3c5bf1e21e8bd6fb6135241495d79fea6cd427c555e8f96cbeeabbc32",
+   "Duel with Zecta"
+  ],
+  [
+   1200,
+   22,
+   "f5fb3aa9650ab53c0d7cb863d18644a42c54a8b3f521275b08980517acb2719d",
+   "Duel with Mips"
+  ],
+  [
+   1224,
+   22,
+   "4c600bdca316da6135f0daba096cd00a5abdcb3ef6f561c1aa4920014ace7613",
+   "Duel with Grog"
+  ],
+  [
+   1248,
+   24,
+   "8e36b4c4081b9b3adda268553292e7da98d3a651f9f619bbbc389650a4160d4a",
+   "Memories of Elina"
+  ],
+  [
+   1276,
+   22,
+   "d327e737162db50363fd29100734cd92549bb49ec8ddf638179f4107fd77f302",
+   "Raiden Farewell"
+  ],
+  [
+   1300,
+   18,
+   "e6a079dcd5b081295b143ac0a2d4c35739913710086e1f96d223b60c7f4cb4cf",
+   "Sculy Ventures"
+  ],
+  [
+   1320,
+   20,
+   "84dfed332e4cf800fef3ecc2b06825ebb3d298f73325091fc39f6934df68dbb5",
+   "Ken and Friends"
+  ],
+  [
+   1344,
+   24,
+   "95e55740838426cae494cc7a7fb56e85635e50e188a225560abb6f7073a16033",
+   "Jonny Wanders"
+  ],
+  [
+   1372,
+   24,
+   "84110b49418444c914a6081388907cbb4ee17f540f4e3a6d942c8a9d295dec54",
+   "Raiden Wanders"
+  ],
+  [
+   1400,
+   24,
+   "ee93118a6fd095d027b3e01243fca5de85b018a838039f70d19b9da9a4ee9340",
+   "Sculy Wanders"
+  ],
+  [
+   1428,
+   20,
+   "ec6c133e6b557b3dda5b723de944498e1fc866b733e2ec5c95762b31742bec5b",
+   "Ken Wanders"
+  ],
+  [
+   1452,
+   16,
+   "332217d780f2ba1be89c3bd4e3e206c3f13b71e643f951f356cbb021accf66aa",
+   "SOS!"
+  ],
+  [
+   1472,
+   26,
+   "dee652d3b5c15a36b892ac62cb994a6c88a139fdf971386abdeb9952aecdde31",
+   "Nayulita Challenges"
+  ],
+  [
+   1500,
+   26,
+   "d41668e415a729f047069618abd947722db47f943b944248274d7a4770f36833",
+   "Girl from Space"
+  ],
+  [
+   1528,
+   20,
+   "d0deb81ac190304a47396a2dde88660e2ecd95b1d4ea249b1f0d2e6c92607cf2",
+   "South Seas Search"
+  ],
+  [
+   1552,
+   26,
+   "225c088258d2209225c5f43fbee998735e6b4ac9ddea2b5732085929d5400ea9",
+   "Colossus Attacked"
+  ],
+  [
+   1580,
+   26,
+   "1ccc1b27d78b9b26e6757468ea2568e83bcbb5d61ab81862215ac41ebd909946",
+   "Show Your Strength"
+  ],
+  [
+   1608,
+   26,
+   "84fed64f2f343bb61673c82e06dbe072ddbfa283ab83539840a998f319898c13",
+   "Martians Return"
+  ]
+ ],
+ "EXEDAT/GAME.BIN": [
+  [
+   6280,
+   8,
+   "3093f696f13ce30fb67ecbbc70a4f214f791bcb73371a64401013483e17da95f",
+   "Items"
+  ],
+  [
+   6292,
+   18,
+   "127c7b9f0f744129c1e1dcdf7741ef1eeb8ef680abcd9a843e639c5421543710",
+   "Options"
+  ],
+  [
+   6312,
+   18,
+   "fc0eec280651ef2686000f36e5a851a6c3ee227a38842544a4744cce834876ca",
+   "Retreat"
+  ],
+  [
+   6332,
+   18,
+   "3e2318a2bf96ebc34d4e9f08d595ce9b72e3f9a5ff1a7398421583a3c92c4966",
+   " Yes    No"
+  ],
+  [
+   6352,
+   18,
+   "2cf2e76d5299c0072600f2639e2700dda095549be84f03811e75cf9431abd7d7",
+   "Really discard?"
+  ]
+ ],
+ "EXEDAT/M0/M00.BIN": [
+  [
+   60,
+   14,
+   "5e7dd570c19206b0e599836b7568dd3eb4ad1c8bc52e160423b7e79157dcf8bc",
+   "Flying Unit"
+  ],
+  [
+   76,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   84,
+   8,
+   "da628c90b942e67e03efd270b2782858abd5da8f7a3d16e53829ab5045c92d3f",
+   "Leg Gun"
+  ],
+  [
+   96,
+   8,
+   "b210c522e3283821af6f75bc6d563d68d9116805995bae316b36c9c472862819",
+   "Armed"
+  ],
+  [
+   108,
+   4,
+   "e9c9ce3ea2c40acb0fbd2232837de7eb8d14a58dd06888b0632b6afaaba680c4",
+   "Work"
+  ],
+  [
+   116,
+   4,
+   "0e51685dc5004b578f4bc1550a6aa477889e178e897eb8b649e528f401ae0cc8",
+   "Bear"
+  ],
+  [
+   124,
+   16,
+   "d4ec5cbf70d1aabf9a864d80ac6445d09c3972e98d013b7f90057a53b12bee8f",
+   "Mars Surveyor"
+  ],
+  [
+   144,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   152,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   164,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   176,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ]
+ ],
+ "EXEDAT/M0/M01.BIN": [
+  [
+   60,
+   18,
+   "293cfad39a4488fac61dc4062c3bd674b34d3319e17ea90bfedc5e833cb34d6a",
+   "Mars Surveyor 2"
+  ],
+  [
+   80,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   88,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   100,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   112,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   124,
+   10,
+   "88d33826643f0668842e203ee72b9401eb39b629b8fe3deefeadb2eb0e371414",
+   "Flyer 4"
+  ],
+  [
+   136,
+   10,
+   "f8d2f61379c566cf359b38bf4bf0f22e4e412a96b82c818c460645b88510b240",
+   "Floater 3"
+  ],
+  [
+   148,
+   12,
+   "191de58f9084889ea0501f2938eaf4d852793164c71b043b9d74846a3957239b",
+   "Hover 2"
+  ],
+  [
+   164,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   172,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   184,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   196,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   204,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   216,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   228,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M0/M02.BIN": [
+  [
+   76,
+   6,
+   "8136ea8f3753b537fc4237a657d4e1b91cc0016333a054047ea75663c0d51405",
+   "Unit 2"
+  ],
+  [
+   84,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   92,
+   16,
+   "d4ec5cbf70d1aabf9a864d80ac6445d09c3972e98d013b7f90057a53b12bee8f",
+   "Mars Surveyor"
+  ]
+ ],
+ "EXEDAT/M0/M03.BIN": [
+  [
+   60,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   68,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   80,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   92,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   104,
+   18,
+   "c90e3508ac2405d6b182f98f657aa491922689aa771179b538f6bd2a9f41063d",
+   "Mars Commander A"
+  ],
+  [
+   124,
+   10,
+   "88d33826643f0668842e203ee72b9401eb39b629b8fe3deefeadb2eb0e371414",
+   "Flyer 4"
+  ],
+  [
+   136,
+   10,
+   "f8d2f61379c566cf359b38bf4bf0f22e4e412a96b82c818c460645b88510b240",
+   "Floater 3"
+  ],
+  [
+   148,
+   12,
+   "191de58f9084889ea0501f2938eaf4d852793164c71b043b9d74846a3957239b",
+   "Hover 2"
+  ],
+  [
+   164,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   172,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   184,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   196,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   204,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   216,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   228,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M0/M04.BIN": [
+  [
+   60,
+   16,
+   "d78dd54d8719053760d849354a7724ae7b04c82ef32f742909083796698bd401",
+   "Fortress Gear"
+  ],
+  [
+   80,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   88,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   100,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   112,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   124,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   136,
+   4,
+   "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+   "Gun"
+  ],
+  [
+   144,
+   12,
+   "ae6dd50e4c04f4c809e6711b0695a044f9cf3086027d85ceba8020a95471177a",
+   "Rocket Gun"
+  ],
+  [
+   160,
+   4,
+   "84f2aba8cd0d397592acad5005eabd736a79a25b2752a5ea03eae06d63be624b",
+   "Fly"
+  ],
+  [
+   168,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   176,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   188,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   200,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   208,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   220,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   232,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M0/M05.BIN": [
+  [
+   204,
+   16,
+   "3e0cb383949b8f28b2eb0e571adbb2c13641a38e172f79ccdf30d3104b20f3d1",
+   "Tabur Comet"
+  ],
+  [
+   224,
+   14,
+   "e9c71f16875e3d28b6dc12ce1d90a359a109d5bd9a5c2e63e467b382e9b9e2eb",
+   "Mars Diver"
+  ],
+  [
+   240,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   248,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   260,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   272,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   284,
+   10,
+   "88d33826643f0668842e203ee72b9401eb39b629b8fe3deefeadb2eb0e371414",
+   "Flyer 4"
+  ],
+  [
+   296,
+   10,
+   "f8d2f61379c566cf359b38bf4bf0f22e4e412a96b82c818c460645b88510b240",
+   "Floater 3"
+  ],
+  [
+   308,
+   12,
+   "191de58f9084889ea0501f2938eaf4d852793164c71b043b9d74846a3957239b",
+   "Hover 2"
+  ],
+  [
+   324,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   332,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   344,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   356,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   364,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   376,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   388,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M0/M06.BIN": [
+  [
+   60,
+   16,
+   "3e0cb383949b8f28b2eb0e571adbb2c13641a38e172f79ccdf30d3104b20f3d1",
+   "Tabur Comet"
+  ]
+ ],
+ "EXEDAT/M0/M07.BIN": [
+  [
+   184,
+   18,
+   "1b780d5d2cc097290e84509cd6ceff4b012f3bdbcbddfc144c829607be49e5df",
+   "Mars Gigantis"
+  ],
+  [
+   204,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   212,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   224,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   236,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   248,
+   6,
+   "414dff2302ea27a9b3e5e0a64446bf662590701d21c0fe7c3acdeffe86721457",
+   "Unit 4"
+  ],
+  [
+   256,
+   6,
+   "bd677487870fa7d6d4b843a35a74c763f42d5cd11f2b59a6348f15d9f11c8af5",
+   "Unit 3"
+  ],
+  [
+   264,
+   6,
+   "8136ea8f3753b537fc4237a657d4e1b91cc0016333a054047ea75663c0d51405",
+   "Unit 2"
+  ],
+  [
+   272,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   280,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   292,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   304,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   312,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   324,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   336,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M0/M08.BIN": [
+  [
+   60,
+   20,
+   "d673eb37499b43b3edba2ce1ac559477cf100e4ae4233770dddd6265282a256d",
+   "Mars Warrior A"
+  ],
+  [
+   84,
+   8,
+   "d7c8adabaf79ab9b7fcb2dd7dc09310f30fdd7592b239ef02c0d2ca67a3a21b9",
+   "Flyer"
+  ],
+  [
+   116,
+   6,
+   "3fbf8ae1054564debdbe52a625ee1b79a2aa6ae7b3ff55bd342298f7a7fb0e50",
+   "Ship"
+  ],
+  [
+   124,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   132,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   144,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   156,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   164,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   176,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   188,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ],
+  [
+   196,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   204,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   216,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   228,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ]
+ ],
+ "EXEDAT/M0/M09.BIN": [
+  [
+   60,
+   20,
+   "41a3e913a7577bd46a243b85c1ff5055cd730599d881d5b722cf2757e7a55d40",
+   "Mars Slasher A"
+  ],
+  [
+   84,
+   8,
+   "d7c8adabaf79ab9b7fcb2dd7dc09310f30fdd7592b239ef02c0d2ca67a3a21b9",
+   "Flyer"
+  ],
+  [
+   116,
+   6,
+   "3fbf8ae1054564debdbe52a625ee1b79a2aa6ae7b3ff55bd342298f7a7fb0e50",
+   "Ship"
+  ],
+  [
+   124,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   132,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   144,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   156,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   164,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   176,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   188,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ],
+  [
+   196,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   204,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   216,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   228,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ]
+ ],
+ "EXEDAT/M0/M10.BIN": [
+  [
+   60,
+   10,
+   "d015c889a3677d36fbb08238b5e9a1dfc5ea3157eb98e9e167418342c8c5014a",
+   "Raptor A"
+  ],
+  [
+   72,
+   8,
+   "d7c8adabaf79ab9b7fcb2dd7dc09310f30fdd7592b239ef02c0d2ca67a3a21b9",
+   "Flyer"
+  ],
+  [
+   104,
+   6,
+   "3fbf8ae1054564debdbe52a625ee1b79a2aa6ae7b3ff55bd342298f7a7fb0e50",
+   "Ship"
+  ],
+  [
+   112,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   120,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   132,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   144,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   152,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   164,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   176,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ],
+  [
+   184,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   192,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   204,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   216,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ]
+ ],
+ "EXEDAT/M0/M11.BIN": [
+  [
+   60,
+   18,
+   "e92658deb3f2967d43cdf6770d30e7c8801d0217c199d2ef423adcd9d5776c82",
+   "Mars Speeder A"
+  ],
+  [
+   80,
+   8,
+   "d7c8adabaf79ab9b7fcb2dd7dc09310f30fdd7592b239ef02c0d2ca67a3a21b9",
+   "Flyer"
+  ],
+  [
+   112,
+   6,
+   "3fbf8ae1054564debdbe52a625ee1b79a2aa6ae7b3ff55bd342298f7a7fb0e50",
+   "Ship"
+  ],
+  [
+   120,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   128,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   140,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   152,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   160,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   172,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   184,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ],
+  [
+   192,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   200,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   212,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   224,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ]
+ ],
+ "EXEDAT/M0/M12.BIN": [
+  [
+   60,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   68,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   80,
+   16,
+   "a0e81277f84374108ffbebea3c0df778b5ff4daa772b385c89f19509cab5a036",
+   "Mars Assassin 3"
+  ],
+  [
+   100,
+   16,
+   "402cc606eff206af76d909a5b33b0ee880b43c95bead91eaccea3c37c59266ee",
+   "Mars Assassin 2"
+  ],
+  [
+   120,
+   16,
+   "3cd138fe5c177dc4f4e8227b060e61eb2861db1b10213e9f0dfed206c4a7acfc",
+   "Mars Assassin 1"
+  ],
+  [
+   140,
+   8,
+   "d7c8adabaf79ab9b7fcb2dd7dc09310f30fdd7592b239ef02c0d2ca67a3a21b9",
+   "Flyer"
+  ],
+  [
+   172,
+   6,
+   "3fbf8ae1054564debdbe52a625ee1b79a2aa6ae7b3ff55bd342298f7a7fb0e50",
+   "Ship"
+  ],
+  [
+   180,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   188,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   200,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   212,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   220,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   232,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   244,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M0/M13.BIN": [
+  [
+   60,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   72,
+   8,
+   "ecfaa7efd7016de95bf1700ed8c39a23613f4da11613166e79e0eadfecec1c0e",
+   "Zecta"
+  ],
+  [
+   84,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   92,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   104,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   116,
+   8,
+   "d7c8adabaf79ab9b7fcb2dd7dc09310f30fdd7592b239ef02c0d2ca67a3a21b9",
+   "Flyer"
+  ],
+  [
+   148,
+   6,
+   "3fbf8ae1054564debdbe52a625ee1b79a2aa6ae7b3ff55bd342298f7a7fb0e50",
+   "Ship"
+  ],
+  [
+   156,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   164,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   176,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   188,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   196,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   208,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   220,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M0/M14.BIN": [
+  [
+   60,
+   16,
+   "a6df57c841e7559637823898bad9ffbc379ab9b83750bad727cf08a5473e39ad",
+   "Mars General"
+  ],
+  [
+   80,
+   4,
+   "c8d303c2f50448667ff35d428fcd8abba58608fef2f34055fbede1d2f5cfe0da",
+   "Mine"
+  ],
+  [
+   88,
+   4,
+   "d00ed112a00788d7ddacfb733ee3b6475d21d8df31ac36b33699519caa24f0ee",
+   "None"
+  ],
+  [
+   96,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   108,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   120,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   128,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   140,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   152,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ],
+  [
+   160,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   168,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   180,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   192,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ]
+ ],
+ "EXEDAT/M0/M15.BIN": [
+  [
+   184,
+   8,
+   "445529bf31cb648c8cda8875db8d100b8721251520d9e0f5a38dd7dd4ffc2455",
+   "Elina"
+  ],
+  [
+   196,
+   18,
+   "4ce04315e7a01bb305098306f56209ca83e7da29b123dd8fefb2aa987ac08218",
+   "Mars Crusher"
+  ],
+  [
+   216,
+   8,
+   "d7c8adabaf79ab9b7fcb2dd7dc09310f30fdd7592b239ef02c0d2ca67a3a21b9",
+   "Flyer"
+  ],
+  [
+   248,
+   6,
+   "3fbf8ae1054564debdbe52a625ee1b79a2aa6ae7b3ff55bd342298f7a7fb0e50",
+   "Ship"
+  ],
+  [
+   256,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   264,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   276,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   288,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   296,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   308,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   320,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ],
+  [
+   328,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   336,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   348,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   360,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ]
+ ],
+ "EXEDAT/M0/M16.BIN": [
+  [
+   60,
+   8,
+   "0b3d6e191a7b76efc57aa2a70bb6716229c9839b9ad3c334537f7f86adacd5b1",
+   "Sauer"
+  ],
+  [
+   72,
+   8,
+   "ddc1813f31edc9a6c9c5db3bed29de08c81757cb75c0bd984b1bc49bf6fdcd6d",
+   "Grog"
+  ],
+  [
+   84,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   96,
+   4,
+   "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+   "Gun"
+  ],
+  [
+   104,
+   12,
+   "ae6dd50e4c04f4c809e6711b0695a044f9cf3086027d85ceba8020a95471177a",
+   "Rocket Gun"
+  ],
+  [
+   120,
+   4,
+   "84f2aba8cd0d397592acad5005eabd736a79a25b2752a5ea03eae06d63be624b",
+   "Fly"
+  ],
+  [
+   128,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   136,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   148,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   160,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   168,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   180,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   192,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M0/M17.BIN": [
+  [
+   60,
+   8,
+   "0b3d6e191a7b76efc57aa2a70bb6716229c9839b9ad3c334537f7f86adacd5b1",
+   "Sauer"
+  ],
+  [
+   72,
+   8,
+   "01805943a286a5dbefc63e97517f93161f06995b826e68fa1dfcbdf5bcd6e753",
+   "Mips"
+  ],
+  [
+   84,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   96,
+   4,
+   "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+   "Gun"
+  ],
+  [
+   104,
+   12,
+   "ae6dd50e4c04f4c809e6711b0695a044f9cf3086027d85ceba8020a95471177a",
+   "Rocket Gun"
+  ],
+  [
+   120,
+   4,
+   "84f2aba8cd0d397592acad5005eabd736a79a25b2752a5ea03eae06d63be624b",
+   "Fly"
+  ],
+  [
+   128,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   136,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   148,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   160,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   168,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   180,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   192,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M0/M18.BIN": [
+  [
+   60,
+   8,
+   "0b3d6e191a7b76efc57aa2a70bb6716229c9839b9ad3c334537f7f86adacd5b1",
+   "Sauer"
+  ],
+  [
+   72,
+   8,
+   "ecfaa7efd7016de95bf1700ed8c39a23613f4da11613166e79e0eadfecec1c0e",
+   "Zecta"
+  ],
+  [
+   84,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   96,
+   4,
+   "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+   "Gun"
+  ],
+  [
+   104,
+   12,
+   "ae6dd50e4c04f4c809e6711b0695a044f9cf3086027d85ceba8020a95471177a",
+   "Rocket Gun"
+  ],
+  [
+   120,
+   4,
+   "84f2aba8cd0d397592acad5005eabd736a79a25b2752a5ea03eae06d63be624b",
+   "Fly"
+  ],
+  [
+   128,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   136,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   148,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   160,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   168,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   180,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   192,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M0/M19.BIN": [
+  [
+   60,
+   8,
+   "0b3d6e191a7b76efc57aa2a70bb6716229c9839b9ad3c334537f7f86adacd5b1",
+   "Sauer"
+  ],
+  [
+   72,
+   6,
+   "18afc4af5c2548cc0038b1c61cd0f2b4d9cb2f9e5138f76786575f937c19f5f6",
+   "Seek"
+  ],
+  [
+   80,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   92,
+   4,
+   "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+   "Gun"
+  ],
+  [
+   100,
+   12,
+   "ae6dd50e4c04f4c809e6711b0695a044f9cf3086027d85ceba8020a95471177a",
+   "Rocket Gun"
+  ],
+  [
+   116,
+   4,
+   "84f2aba8cd0d397592acad5005eabd736a79a25b2752a5ea03eae06d63be624b",
+   "Fly"
+  ],
+  [
+   124,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   132,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   144,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   156,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   164,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   176,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   188,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M1/M20.BIN": [
+  [
+   60,
+   16,
+   "d78dd54d8719053760d849354a7724ae7b04c82ef32f742909083796698bd401",
+   "Fortress Gear"
+  ],
+  [
+   80,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   88,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   100,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   112,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   124,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   136,
+   4,
+   "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+   "Gun"
+  ],
+  [
+   144,
+   12,
+   "ae6dd50e4c04f4c809e6711b0695a044f9cf3086027d85ceba8020a95471177a",
+   "Rocket Gun"
+  ],
+  [
+   160,
+   4,
+   "84f2aba8cd0d397592acad5005eabd736a79a25b2752a5ea03eae06d63be624b",
+   "Fly"
+  ],
+  [
+   168,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   176,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   188,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   200,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   208,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   220,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   232,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M1/M21.BIN": [
+  [
+   60,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   72,
+   14,
+   "8f4645e8d9e8ec20d1c3efef4357425c8418908befeb8b751355df52e8b000a4",
+   "Elixer Eye"
+  ],
+  [
+   88,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   100,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   112,
+   4,
+   "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+   "Gun"
+  ],
+  [
+   120,
+   12,
+   "ae6dd50e4c04f4c809e6711b0695a044f9cf3086027d85ceba8020a95471177a",
+   "Rocket Gun"
+  ],
+  [
+   136,
+   4,
+   "84f2aba8cd0d397592acad5005eabd736a79a25b2752a5ea03eae06d63be624b",
+   "Fly"
+  ],
+  [
+   144,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   152,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   164,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   176,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   184,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   196,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   208,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M1/M22.BIN": [
+  [
+   60,
+   14,
+   "8f4645e8d9e8ec20d1c3efef4357425c8418908befeb8b751355df52e8b000a4",
+   "Elixer Eye"
+  ],
+  [
+   76,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   88,
+   8,
+   "01805943a286a5dbefc63e97517f93161f06995b826e68fa1dfcbdf5bcd6e753",
+   "Mips"
+  ],
+  [
+   100,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   112,
+   4,
+   "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+   "Gun"
+  ],
+  [
+   120,
+   12,
+   "ae6dd50e4c04f4c809e6711b0695a044f9cf3086027d85ceba8020a95471177a",
+   "Rocket Gun"
+  ],
+  [
+   136,
+   4,
+   "84f2aba8cd0d397592acad5005eabd736a79a25b2752a5ea03eae06d63be624b",
+   "Fly"
+  ],
+  [
+   144,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   152,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   164,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   176,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   184,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   196,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   208,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M1/M23.BIN": [
+  [
+   60,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   68,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   80,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   92,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   104,
+   16,
+   "b0b4218930998850e7105a52437ca699515cb3ceb221163157fdf41fe542aa0a",
+   "System Guard"
+  ],
+  [
+   124,
+   6,
+   "18afc4af5c2548cc0038b1c61cd0f2b4d9cb2f9e5138f76786575f937c19f5f6",
+   "Seek"
+  ],
+  [
+   132,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   144,
+   4,
+   "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+   "Gun"
+  ],
+  [
+   152,
+   12,
+   "ae6dd50e4c04f4c809e6711b0695a044f9cf3086027d85ceba8020a95471177a",
+   "Rocket Gun"
+  ],
+  [
+   168,
+   4,
+   "84f2aba8cd0d397592acad5005eabd736a79a25b2752a5ea03eae06d63be624b",
+   "Fly"
+  ],
+  [
+   176,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   184,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   196,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   208,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   216,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   228,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   240,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M1/M24.BIN": [
+  [
+   184,
+   14,
+   "c8800a852b4180ef65ca5724d2f9f4ef8e24cf5a4c11546880ccef0ae994ed6f",
+   "Elixer Core"
+  ],
+  [
+   200,
+   8,
+   "3b607de95c8f9ef4dc413101f04384b9c41c2949059143667df3a911cf9abcde",
+   "Moon Gen"
+  ],
+  [
+   212,
+   16,
+   "3e0cb383949b8f28b2eb0e571adbb2c13641a38e172f79ccdf30d3104b20f3d1",
+   "Tabur Comet"
+  ],
+  [
+   232,
+   8,
+   "0b3d6e191a7b76efc57aa2a70bb6716229c9839b9ad3c334537f7f86adacd5b1",
+   "Sauer"
+  ],
+  [
+   244,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   256,
+   4,
+   "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+   "Gun"
+  ],
+  [
+   264,
+   12,
+   "ae6dd50e4c04f4c809e6711b0695a044f9cf3086027d85ceba8020a95471177a",
+   "Rocket Gun"
+  ],
+  [
+   280,
+   4,
+   "84f2aba8cd0d397592acad5005eabd736a79a25b2752a5ea03eae06d63be624b",
+   "Fly"
+  ],
+  [
+   288,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   296,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   308,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   320,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   328,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   340,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   352,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M1/M25.BIN": [
+  [
+   60,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   68,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   80,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   92,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   104,
+   6,
+   "18afc4af5c2548cc0038b1c61cd0f2b4d9cb2f9e5138f76786575f937c19f5f6",
+   "Seek"
+  ],
+  [
+   112,
+   8,
+   "01805943a286a5dbefc63e97517f93161f06995b826e68fa1dfcbdf5bcd6e753",
+   "Mips"
+  ],
+  [
+   124,
+   8,
+   "d7c8adabaf79ab9b7fcb2dd7dc09310f30fdd7592b239ef02c0d2ca67a3a21b9",
+   "Flyer"
+  ],
+  [
+   156,
+   6,
+   "3fbf8ae1054564debdbe52a625ee1b79a2aa6ae7b3ff55bd342298f7a7fb0e50",
+   "Ship"
+  ],
+  [
+   164,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   172,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   184,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   196,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   204,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   216,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   228,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M1/M26.BIN": [
+  [
+   60,
+   8,
+   "ddc1813f31edc9a6c9c5db3bed29de08c81757cb75c0bd984b1bc49bf6fdcd6d",
+   "Grog"
+  ],
+  [
+   72,
+   8,
+   "ecfaa7efd7016de95bf1700ed8c39a23613f4da11613166e79e0eadfecec1c0e",
+   "Zecta"
+  ],
+  [
+   84,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   92,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   104,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   116,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   128,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   140,
+   4,
+   "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+   "Gun"
+  ],
+  [
+   148,
+   12,
+   "ae6dd50e4c04f4c809e6711b0695a044f9cf3086027d85ceba8020a95471177a",
+   "Rocket Gun"
+  ],
+  [
+   164,
+   4,
+   "84f2aba8cd0d397592acad5005eabd736a79a25b2752a5ea03eae06d63be624b",
+   "Fly"
+  ],
+  [
+   172,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   180,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   192,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   204,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   212,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   224,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   236,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M1/M27.BIN": [
+  [
+   60,
+   16,
+   "d78dd54d8719053760d849354a7724ae7b04c82ef32f742909083796698bd401",
+   "Fortress Gear"
+  ],
+  [
+   80,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   88,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   100,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   112,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   124,
+   8,
+   "d7c8adabaf79ab9b7fcb2dd7dc09310f30fdd7592b239ef02c0d2ca67a3a21b9",
+   "Flyer"
+  ],
+  [
+   156,
+   6,
+   "3fbf8ae1054564debdbe52a625ee1b79a2aa6ae7b3ff55bd342298f7a7fb0e50",
+   "Ship"
+  ],
+  [
+   164,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   172,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   184,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   196,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   204,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   216,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   228,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M1/M28.BIN": [
+  [
+   60,
+   18,
+   "c90e3508ac2405d6b182f98f657aa491922689aa771179b538f6bd2a9f41063d",
+   "Mars Commander A"
+  ],
+  [
+   80,
+   16,
+   "d73f4b0dbdf9671782a4dd55e6ff3595a15c8e511a3046e63e390f9a61ff23c7",
+   "Mars Maxim A"
+  ],
+  [
+   100,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   108,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   120,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   132,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   144,
+   6,
+   "23f525f3d045321d0e34bc32d451e9eb9d411c89da60f102074c18becc4a85e1",
+   "Cargo"
+  ],
+  [
+   156,
+   4,
+   "726b5b2deaec69ae5fbe13b13ab2aa9d9077baeff9c9f47439135bf650d8c844",
+   "Gun"
+  ],
+  [
+   164,
+   12,
+   "ae6dd50e4c04f4c809e6711b0695a044f9cf3086027d85ceba8020a95471177a",
+   "Rocket Gun"
+  ],
+  [
+   180,
+   4,
+   "84f2aba8cd0d397592acad5005eabd736a79a25b2752a5ea03eae06d63be624b",
+   "Fly"
+  ],
+  [
+   188,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   196,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   208,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   220,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   228,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   240,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   252,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M1/M29.BIN": [
+  [
+   60,
+   10,
+   "7acc2920cc164f124aac79d2f284c0101b854ba480b75b8948c2a6ca6b728089",
+   "Emperor"
+  ],
+  [
+   72,
+   8,
+   "ddc1813f31edc9a6c9c5db3bed29de08c81757cb75c0bd984b1bc49bf6fdcd6d",
+   "Grog"
+  ],
+  [
+   84,
+   10,
+   "546f7f61baf0df8585acb5a212065c9e9fd8fdbab29384a3e2b4b0131b92d4e4",
+   "Throne"
+  ],
+  [
+   96,
+   6,
+   "80dae467fd9a0b36b1e4926ddf1191688e8a129b02897db0f6b90a3a3afd51a1",
+   "Edge"
+  ],
+  [
+   104,
+   10,
+   "3bef280fd6adcf452e0f100c11bf2d1875b64b98dcb5c1964c6427df1449a859",
+   "Cyclope"
+  ],
+  [
+   116,
+   8,
+   "eca5c35f3495ebaaccbf792e6fe4b7f94eabc72f10f11207ca7738f63c5047bf",
+   "Harpy"
+  ],
+  [
+   128,
+   8,
+   "b2c7f8ca1e999f5875a12ec43342e706343f428d6fd79f566d46e4fc152987f1",
+   "Brave"
+  ],
+  [
+   140,
+   16,
+   "53ddae3e01aedca74f8f3520564b2db3125d82b27f993cecb4373ac25d97505d",
+   "Ares Emperor"
+  ],
+  [
+   160,
+   8,
+   "d7c8adabaf79ab9b7fcb2dd7dc09310f30fdd7592b239ef02c0d2ca67a3a21b9",
+   "Flyer"
+  ],
+  [
+   192,
+   6,
+   "3fbf8ae1054564debdbe52a625ee1b79a2aa6ae7b3ff55bd342298f7a7fb0e50",
+   "Ship"
+  ],
+  [
+   200,
+   6,
+   "74e2a5430180f1081894392f4a7ab308932c202c47e11af57c701855768b52e7",
+   "Unit 1"
+  ],
+  [
+   208,
+   8,
+   "e7446f4d620c6ac8a7da0efe4f745b781aa1ae3e5644468137655605eccce0f1",
+   "Gear D2"
+  ],
+  [
+   220,
+   8,
+   "e9990ebc360a6409a769461c320f538c7ed295848161d0e1f689f748bad757a5",
+   "Gear D1"
+  ],
+  [
+   232,
+   6,
+   "da7b2804ba91745864d6d6e7146f686fc483600e8cb02edeb83b8338818d8e58",
+   "Gear C"
+  ],
+  [
+   240,
+   8,
+   "c602f85ee87bd1d27f8b811e1d5796072d772a51f1ce0f384ef1c74168eb9e4b",
+   "Gear B2"
+  ],
+  [
+   252,
+   8,
+   "f271e08a90fee10975a8d0ffa43008a8d26cd9e109e4e037f03525a6fa8738e4",
+   "Gear B1"
+  ],
+  [
+   264,
+   6,
+   "14e56b99e2f5fc8da70778d76e459e02696ee883c37d0a04888fd1454bed30fc",
+   "Gear A"
+  ]
+ ],
+ "EXEDAT/M1/M30.BIN": [
+  [
+   32,
+   14,
+   "c5b24e94f4f05d5dc110434d084ff81da884c530c61b3bd211e8de5fcb31971d",
+   "Walter Gear"
+  ]
+ ],
+ "EXEDAT/M1/M31.BIN": [
+  [
+   60,
+   16,
+   "3e0cb383949b8f28b2eb0e571adbb2c13641a38e172f79ccdf30d3104b20f3d1",
+   "Tabur Comet"
+  ],
+  [
+   80,
+   10,
+   "e6d0834149fbfa5d90f5f1052e4f7bb472977e154102badf38965b80051e9bfa",
+   "Booster"
+  ],
+  [
+   92,
+   16,
+   "d4ec5cbf70d1aabf9a864d80ac6445d09c3972e98d013b7f90057a53b12bee8f",
+   "Mars Surveyor"
+  ]
+ ],
+ "EXEDAT/MENU.BIN": [
+  [
+   83240,
+   24,
+   "c542e814b7b644e701ccca34a7cb48db98d87e1c127b81d2a04e91fc04388e25",
+   "Pit Stop"
+  ],
+  [
+   83275,
+   24,
+   "4d4741a3b92b1e6c91d1cf73f824190af40d79fd00a04b6b774f0900aeb1743f",
+   "Cleaning Blitz"
+  ],
+  [
+   83310,
+   24,
+   "89c250ce8344de78cce30d9392279c9fd350c32ffb141d42dfd97e45a9f8f8bd",
+   "Cooking Class"
+  ],
+  [
+   83345,
+   24,
+   "e8bb316e1f0601b96cffe791f2e697dcb3005ecf2eca3e90a35b6f952b6d014b",
+   "Bonus Track 1"
+  ],
+  [
+   83380,
+   24,
+   "30071c30180f1466cf2da634ac996e6ddd1ce32a4d19186d5efd5b06c22b8f33",
+   "Bonus Track 2"
+  ],
+  [
+   83415,
+   24,
+   "5ff4a0e4c62c0c01d00a1499bb88095a4f5b63b5a23b19f348bf35dd8916a132",
+   "????"
+  ]
+ ],
+ "EXEDAT/SEL.BIN": [
+  [
+   7540,
+   18,
+   "3e2318a2bf96ebc34d4e9f08d595ce9b72e3f9a5ff1a7398421583a3c92c4966",
+   " Yes    No"
+  ],
+  [
+   7560,
+   18,
+   "194d03508ae8237e4a97fa47722f7efccc3c71ab7ed410379e1388a65d1daef0",
+   "Discard?"
+  ]
+ ],
+ "EXEDAT/VS.BIN": [
+  [
+   192,
+   18,
+   "4ce04315e7a01bb305098306f56209ca83e7da29b123dd8fefb2aa987ac08218",
+   "Mars Crusher"
+  ],
+  [
+   212,
+   16,
+   "a6df57c841e7559637823898bad9ffbc379ab9b83750bad727cf08a5473e39ad",
+   "Mars General"
+  ],
+  [
+   232,
+   16,
+   "4a4b2e6cacf30a5532f8c9a272ceeeb629f2eba7d5de73137cc44240b47ce17a",
+   "Mars Speeder"
+  ],
+  [
+   252,
+   18,
+   "630c9e824ef1dc3277594c3035c6cf2b0495ba50b7efab5351b201c6cbe71327",
+   "Mars Slasher"
+  ],
+  [
+   272,
+   18,
+   "b7ee5a164fa36390ec2909143af348f25afddfd0177361563ae685080caac132",
+   "Mars Warrior"
+  ],
+  [
+   292,
+   18,
+   "1b780d5d2cc097290e84509cd6ceff4b012f3bdbcbddfc144c829607be49e5df",
+   "Mars Gigantis"
+  ],
+  [
+   312,
+   18,
+   "a218ce2b2f8824807f6d78ab7fa17c599d4fc5be4dcaf45d4624542a635ecac4",
+   "Mars Surveyor"
+  ],
+  [
+   332,
+   16,
+   "4517f30269e84b16670df19aee312aa6c875bb03aecedd962de423b244c9d4af",
+   "Mars Crawler"
+  ],
+  [
+   352,
+   14,
+   "19c2a95741196813da67c0d9b040a477c0b87bdcab66542a05492695069c7d1c",
+   "Mars Worker"
+  ],
+  [
+   368,
+   14,
+   "c5b24e94f4f05d5dc110434d084ff81da884c530c61b3bd211e8de5fcb31971d",
+   "Walter Gear"
+  ],
+  [
+   384,
+   16,
+   "53ddae3e01aedca74f8f3520564b2db3125d82b27f993cecb4373ac25d97505d",
+   "Ares Emperor"
+  ],
+  [
+   404,
+   18,
+   "43ef455d5ec14880ab56899371b0150ddbb6172431d78911761a30f40b19f29d",
+   "Fortress 3"
+  ],
+  [
+   424,
+   18,
+   "3cdf459e5837091e042687d2d985fab32dd2745a5d515c8c652cfa9f42f5243a",
+   "Fortress 2"
+  ],
+  [
+   444,
+   18,
+   "8d9e31caa4126ca3e4826e208ab58665426754edabc90d944a26c7832d8038a4",
+   "Fortress 1"
+  ],
+  [
+   464,
+   8,
+   "0b3d6e191a7b76efc57aa2a70bb6716229c9839b9ad3c334537f7f86adacd5b1",
+   "Sauer"
+  ],
+  [
+   476,
+   14,
+   "a327be6c844167682b7089cffc44ce3ba5a389071a3ead7bb3e8e36abddac3f3",
+   "Scherzando"
+  ],
+  [
+   492,
+   10,
+   "5c2a82fd534024fc90da0e292af2fc4a6e7244dc4fcc32ef8d0ece4bb7803d57",
+   "Agitato"
+  ],
+  [
+   504,
+   12,
+   "beb9242a9264d864464a471fe6590b0e061c03156be541ce21fc433155529622",
+   "Pastorale"
+  ],
+  [
+   520,
+   12,
+   "04224c9794f0657fbb3d30b23d687b7829a8de18f2cad0950d2ee7e4ed905c85",
+   "Spartacus"
+  ]
+ ]
+}

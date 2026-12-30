@@ -1,0 +1,116 @@
+[
+  {
+    "screen": "card-en.png",
+    "id": "SELECT/MSG/TOP_MSG.DAT:2:101:1",
+    "rect": [
+      46,
+      177,
+      240,
+      36
+    ],
+    "slots": [
+      [
+        31,
+        217,
+        116,
+        16
+      ],
+      [
+        176,
+        217,
+        116,
+        16
+      ]
+    ]
+  },
+  {
+    "screen": "scene01-101.png",
+    "id": "SELECT/MSG/M0/INTMSG01.DAT:0:101:0",
+    "rect": [
+      51,
+      179,
+      240,
+      57
+    ],
+    "portrait": [
+      7,
+      179,
+      40,
+      50
+    ],
+    "advance": [
+      295,
+      221,
+      16,
+      14
+    ]
+  },
+  {
+    "screen": "deploy-en.png",
+    "choices": [
+      [
+        99,
+        214,
+        48,
+        18
+      ],
+      [
+        167,
+        214,
+        48,
+        18
+      ]
+    ]
+  },
+  {
+    "screen": "command-en.png",
+    "id": "SELECT/MSG/INTMSG00.DAT:4:100:0",
+    "rect": [
+      47,
+      216,
+      240,
+      18
+    ]
+  },
+  {
+    "screen": "014-dialogue.png",
+    "rect": [
+      51,
+      179,
+      240,
+      57
+    ],
+    "line_widths": [
+      214,
+      205
+    ]
+  },
+  {
+    "screen": "014-command.png",
+    "resource": "SHIP01",
+    "inset": 4,
+    "labels": [
+      "Command",
+      "Computer",
+      "Gear Bay",
+      "Lab",
+      "Hall"
+    ]
+  },
+  {
+    "screen": "014-lab2.png",
+    "resource": "SHIP00",
+    "inset": 4,
+    "labels": [
+      "View Titles",
+      "Items",
+      "Upgrade",
+      "Leave Room"
+    ]
+  },
+  {
+    "screen": "014-scroll3.png",
+    "resource": "SELECT/OTHERS/SC_ED1.DAT",
+    "pages": 2
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "disc": 1,
+    "rows": 35198,
+    "states": {
+      "inserted": 34477,
+      "control": 668,
+      "separator": 53
+    },
+    "distinct": {
+      "inserted": 3916,
+      "control": 31,
+      "separator": 1
+    },
+    "track_sha256": "8c538e2a1f7346e341754f4f8f7cd6619e9d033eb62272aff53eb6344dfff8be"
+  },
+  {
+    "disc": 2,
+    "rows": 35198,
+    "states": {
+      "inserted": 34477,
+      "control": 668,
+      "separator": 53
+    },
+    "distinct": {
+      "inserted": 3916,
+      "control": 31,
+      "separator": 1
+    },
+    "track_sha256": "d4b332c5675e7cd7fafee355daa2f3ade4ba242b14d5850ae7106b31567788a9"
+  }
+]

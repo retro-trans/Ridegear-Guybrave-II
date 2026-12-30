@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.otf binary
+LICENSE-TOOLS.md -text
+LICENSE-TEXT.txt -text
+tools/font/** -text
