@@ -1,5 +1,10 @@
 # Ridegear Guybrave II
 
+## 0.8.0 First public release
+
+- Packaged both Japanese PlayStation discs for Retro Trans Automatic and manual xdelta3 installation. The translated tracks match 0.1.6 byte for byte.
+- Added disc IDs SLPS-01643 and SLPS-01644 to the Retro Trans game library. Both patches require clean Track 1 BIN files.
+
 ## 0.1.6 English test build
 
 - Removed the gradient from the English glyphs, dialogue vertex colors and translated menu labels. Retained the dark offset shadow, selection states and background shading.

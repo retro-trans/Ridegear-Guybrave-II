@@ -10,16 +10,16 @@ Help us proofread the dialogue and test alternate pilots, later missions and the
 
 ## Play it
 
-**No patch has been published yet.** The current development build is **0.1.6**. It covers dialogue, menus, equipment, training instructions, scrolling story pages and two song-credit blocks. You can [build it locally](docs/BUILD.md) using your own discs.
+**[Download v0.8.0](https://github.com/retro-trans/Ridegear-Guybrave-II/releases/tag/v0.8.0)** is the first public release. It covers dialogue, menus, equipment, training instructions, scrolling story pages and two song-credit blocks. You can [build it locally](docs/BUILD.md) using your own discs.
 
 ### Apply
 
-The build produces two full patches in `work/output`. Each patch takes the original raw Track 1 BIN from the matching disc.
+Use [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest) in Automatic mode with each clean Track 1 BIN separately. For manual patching, download both patches into `work/output`. Each patch takes the original raw Track 1 BIN from the matching disc.
 
-| Japanese source | Local patch |
+| Japanese source | Full patch |
 | --- | --- |
-| Disc 1 · SLPS-01643 | `Guybrave-II-0.1.6-D1.xdelta` |
-| Disc 2 · SLPS-01644 | `Guybrave-II-0.1.6-D2.xdelta` |
+| Disc 1 · SLPS-01643 | [Guybrave-II-0.8.0-D1.xdelta](https://github.com/retro-trans/Ridegear-Guybrave-II/releases/download/v0.8.0/Guybrave-II-0.8.0-D1.xdelta) |
+| Disc 2 · SLPS-01644 | [Guybrave-II-0.8.0-D2.xdelta](https://github.com/retro-trans/Ridegear-Guybrave-II/releases/download/v0.8.0/Guybrave-II-0.8.0-D2.xdelta) |
 
 Compare all four source tracks with [the original SHA-256 values](docs/source.json). Keep your originals separate. If you already built both discs, open the Disc 1 CUE in `work/output`. To apply the two local deltas to another clean set, run this PowerShell example from the folder containing the original BIN and CUE files, with the patches in `work/output` and xdelta3 on PATH.
 
@@ -28,7 +28,7 @@ New-Item -ItemType Directory -Path English -ErrorAction Stop | Out-Null
 foreach ($d in 1,2) {
     $base = "Ridegear Guybrave II (Japan) (Disc $d)"
     $track = "$base (Track 1).bin"
-    xdelta3 -d -s "$track" "work/output/Guybrave-II-0.1.6-D$d.xdelta" "English/$track"
+    xdelta3 -d -s "$track" "work/output/Guybrave-II-0.8.0-D$d.xdelta" "English/$track"
     if ($LASTEXITCODE) { throw "Disc $d failed" }
     Copy-Item "$base (Track 2).bin","$base.cue" -Destination English
     Get-FileHash "English/$track" -Algorithm SHA256
@@ -82,4 +82,4 @@ Supply your own game. You may fork, modify and share the original project work a
 
 Each disc has 34,477 translated message references covering 3,916 distinct strings. The discs share message banks. The project has had accuracy, editorial and proofreading passes. A full independent human review is still open.
 
-Earlier assisted tests reached South Seas Search. Build 0.1.5 passed a Mission 1 clear, rescue and cold reload. Build 0.1.6 reproduced both patches from English-only sources and passed the briefing and menu checks. Full routes, natural endings, disc switching and real hardware remain unverified. See [QA](docs/QA.md) and the [changelog](docs/CHANGELOG.md).
+The 0.8.0 output matches the verified 0.1.6 disc hashes. Earlier assisted tests reached South Seas Search. Build 0.1.5 passed a Mission 1 clear, rescue and cold reload. Build 0.1.6 reproduced both patches from English-only sources and passed the briefing and menu checks. Full routes, natural endings, disc switching and real hardware remain unverified. See [QA](docs/QA.md) and the [changelog](docs/CHANGELOG.md).

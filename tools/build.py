@@ -356,7 +356,7 @@ def build(d, write):
         == hashes[track(d, 2).name]
     )
     if "--delta" in sys.argv:
-        patch = out / f"Guybrave-II-0.1.6-D{d}.xdelta"
+        patch = out / f"Guybrave-II-0.8.0-D{d}.xdelta"
         tmp = src / f"check{d}.bin"
         for args in [("-e", base, target, patch), ("-d", base, patch, tmp)]:
             subprocess.run(
